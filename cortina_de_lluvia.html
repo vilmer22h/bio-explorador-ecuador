@@ -594,7 +594,6 @@
       padding-left: 18px;
     }
   </style>
-
   <!-- 1. TÍTULO PRINCIPAL E INTRODUCCIÓN CONTINUA -->
   <div class="clb-section">
     <div class="clb-meta-row">
@@ -1274,63 +1273,5 @@
         });
       });
     })();
-
-
-if (labDesc) labDesc.textContent = 'La columna de gotas atraviesa la atmósfera sin ev...';
-    }
-  });
-})();
-(function () {
-  var objetivo =
-    document.getElementById('cortina-lluvia-blogger') ||
-    document.querySelector('main') ||
-    document.body;
-
-  function enviarAltura() {
-    if (!window.parent || window.parent === window) return;
-
-    var altoContenido = objetivo
-      ? Math.ceil(objetivo.getBoundingClientRect().height)
-      : 0;
-
-    var altoDocumento = Math.max(
-      document.body ? document.body.scrollHeight : 0,
-      document.documentElement ? document.documentElement.scrollHeight : 0
-    );
-
-    var alturaFinal = Math.max(altoContenido, altoDocumento);
-
-    if (alturaFinal > 100) {
-      window.parent.postMessage(
-        {
-          type: 'cortina-lluvia-resize',
-          height: alturaFinal
-        },
-        '*'
-      );
-    }
-  }
-
-  window.addEventListener('load', function () {
-    enviarAltura();
-    setTimeout(enviarAltura, 250);
-    setTimeout(enviarAltura, 800);
-  });
-
-  window.addEventListener('resize', enviarAltura);
-  document.addEventListener('click', function () {
-    setTimeout(enviarAltura, 60);
-    setTimeout(enviarAltura, 250);
-  });
-
-  if (typeof ResizeObserver !== 'undefined' && objetivo) {
-    var observer = new ResizeObserver(function () {
-      enviarAltura();
-    });
-    observer.observe(objetivo);
-  }
-})();
-</script>
-</div>
   </script>
 </div>
