@@ -16,88 +16,380 @@
             --admin-bar: #1f2937;
         }
 
-        body { font-family: 'Inter', sans-serif; background-color: var(--bg); color: var(--text-main); margin: 0; padding: 0; }
-        * { transition: background-color 0.2s ease; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+        }
+
+        * {
+            box-sizing: border-box;
+            transition: background-color 0.2s ease;
+        }
 
         /* Barras y Contenedores */
-        .admin-toolbar { background: var(--admin-bar); padding: 8px 20px; display: flex; justify-content: flex-end; gap: 15px; }
-        .admin-toolbar a { color: #d1d5db; text-decoration: none; font-size: 0.75rem; font-weight: 600; text-transform: uppercase; display: flex; align-items: center; gap: 5px; }
-        .admin-toolbar a:hover { color: var(--primary); }
+        .admin-toolbar {
+            background: var(--admin-bar);
+            padding: 8px 20px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+        }
 
-        .container { max-width: 1400px; margin: 0 auto; padding: 20px; }
-        header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; padding-bottom: 20px; border-bottom: 2px solid #e5e7eb; }
-        .logo-area h1 { font-size: 2.8rem; font-weight: 800; margin: 0; letter-spacing: -1.5px; background: linear-gradient(135deg, var(--primary), var(--primary-dark)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .admin-toolbar a {
+            color: #d1d5db;
+            text-decoration: none;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .admin-toolbar a:hover {
+            color: var(--primary);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .logo-area h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin: 0;
+            letter-spacing: -1.5px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
 
         /* Estadísticas */
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 40px; }
-        .stat-card { background: white; padding: 20px; border-radius: 12px; border: 1px solid #e5e7eb; text-align: center; }
-        .stat-value { display: block; font-size: 2.2rem; font-weight: 800; color: var(--primary); margin-bottom: 5px; }
-        .stat-label { font-size: 0.7rem; color: var(--text-muted); text-transform: uppercase; font-weight: 700; }
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #e5e7eb;
+            text-align: center;
+        }
+
+        .stat-value {
+            display: block;
+            font-size: 2.2rem;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            font-weight: 700;
+        }
 
         /* Grid y Tarjetas */
-        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; margin-top: 10px; }
-        .card { background: var(--card-bg); border-radius: 10px; border: 1px solid #e5e7eb; overflow: hidden; transition: all 0.3s ease; cursor: pointer; position: relative; }
-        .card:hover { transform: translateY(-4px); box-shadow: 0 12px 20px rgba(0,0,0,0.1); }
-        
-        .img-container { width: 100%; aspect-ratio: 4/3; background: #e5e7eb; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-        .img-container img { width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 0.4s ease; }
-        .img-container img.loaded { opacity: 1; }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 10px;
+        }
 
-        .info { padding: 12px; text-align: center; }
-        .name { display: block; font-size: 0.95rem; font-weight: 700; }
-        .name.italic { font-style: italic; }
-        .rank-label { font-size: 0.65rem; color: var(--primary-dark); text-transform: uppercase; font-weight: 600; background: rgba(16, 185, 129, 0.1); padding: 2px 6px; border-radius: 4px; display: inline-block; margin-bottom: 5px; }
-        .obs-id { display: block; margin-top: 8px; font-size: 0.7rem; color: #9ca3af; font-family: monospace; }
-        .card-count { position: absolute; top: 10px; left: 10px; background: var(--primary); color: white; font-size: 0.65rem; font-weight: 800; padding: 2px 8px; border-radius: 20px; z-index: 2; }
+        .card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            border: 1px solid #e5e7eb;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .img-container {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: #e5e7eb;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        .img-container img.loaded {
+            opacity: 1;
+        }
+
+        .info {
+            padding: 12px;
+            text-align: center;
+        }
+
+        .name {
+            display: block;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        .name.italic {
+            font-style: italic;
+        }
+
+        .rank-label {
+            font-size: 0.65rem;
+            color: var(--primary-dark);
+            text-transform: uppercase;
+            font-weight: 600;
+            background: rgba(16, 185, 129, 0.1);
+            padding: 2px 6px;
+            border-radius: 4px;
+            display: inline-block;
+            margin-bottom: 5px;
+        }
+
+        .obs-id {
+            display: block;
+            margin-top: 8px;
+            font-size: 0.7rem;
+            color: #9ca3af;
+            font-family: monospace;
+        }
+
+        .card-count {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: var(--primary);
+            color: white;
+            font-size: 0.65rem;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 20px;
+            z-index: 2;
+        }
 
         /* Botón de Selección (+) */
-        .btn-select { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; border-radius: 50%; border: none; background: white; color: var(--text-main); cursor: pointer; display: flex; align-items: center; justify-content: center; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.15); z-index: 10; font-size: 1.2rem; }
-        .btn-select.active { background: var(--primary); color: white; }
+        .btn-select {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: none;
+            background: white;
+            color: var(--text-main);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            z-index: 10;
+            font-size: 1.2rem;
+        }
+
+        .btn-select.active {
+            background: var(--primary);
+            color: white;
+        }
 
         /* Panel de Control de Selección */
-        #panel-seleccion { position: fixed; bottom: 25px; right: 25px; background: #1f2937; color: white; padding: 15px 25px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.4); z-index: 2000; display: flex; gap: 15px; align-items: center; border: 1px solid rgba(255,255,255,0.1); }
-        .btn-action { border: none; padding: 10px 18px; border-radius: 8px; cursor: pointer; font-weight: 700; font-size: 0.85rem; transition: transform 0.1s; }
-        .btn-action:active { transform: scale(0.95); }
-        .btn-pdf { background: var(--primary); color: white; }
-        .btn-clear { background: #ef4444; color: white; }
+        #panel-seleccion {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #1f2937;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            z-index: 2000;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-action {
+            border: none;
+            padding: 10px 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: transform 0.1s;
+        }
+
+        .btn-action:active {
+            transform: scale(0.95);
+        }
+
+        .btn-pdf {
+            background: var(--primary);
+            color: white;
+        }
+
+        .btn-clear {
+            background: #ef4444;
+            color: white;
+        }
 
         /* Jerarquía Taxonómica */
-        .nivel-taxonomico { margin-bottom: 30px; padding: 10px 0; }
-        .nivel-taxonomico .nivel-taxonomico { margin-left: 20px; border-left: 2px solid #d1d5db; padding-left: 20px; }
-        .titulo-tax { font-weight: 700; color: var(--text-main); margin: 20px 0 10px 0; text-transform: uppercase; display: flex; justify-content: space-between; align-items: center; }
+        .nivel-taxonomico {
+            margin-bottom: 30px;
+            padding: 10px 0;
+        }
+
+        .nivel-taxonomico .nivel-taxonomico {
+            margin-left: 20px;
+            border-left: 2px solid #d1d5db;
+            padding-left: 20px;
+        }
+
+        .titulo-tax {
+            font-weight: 700;
+            color: var(--text-main);
+            margin: 20px 0 10px 0;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
         /* UI General */
-        .breadcrumb { background: white; padding: 12px 20px; border-radius: 8px; margin-bottom: 20px; font-size: 0.85rem; }
-        .breadcrumb span { color: var(--primary); cursor: pointer; font-weight: 600; }
-        .search-box input { padding: 10px 20px; border-radius: 20px; border: 1px solid #d1d5db; width: 280px; outline: none; }
-        .section-title { font-size: 0.9rem; color: var(--text-muted); margin: 40px 0 20px 0; border-left: 4px solid var(--primary); padding-left: 12px; text-transform: uppercase; font-weight: 800; }
+        .breadcrumb {
+            background: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 0.85rem;
+        }
+
+        .breadcrumb span {
+            color: var(--primary);
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .search-box input {
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 1px solid #d1d5db;
+            width: 280px;
+            outline: none;
+        }
+
+        .section-title {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin: 40px 0 20px 0;
+            border-left: 4px solid var(--primary);
+            padding-left: 12px;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
 
         /* Modal */
-        .modal { display: none; position: fixed; z-index: 3000; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.9); justify-content: center; align-items: center; backdrop-filter: blur(5px); }
-        .modal-content { max-width: 90%; max-height: 90%; border-radius: 8px; }
-        .close-modal { position: absolute; top: 20px; right: 30px; color: white; font-size: 40px; cursor: pointer; background: none; border: none; }
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 3000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(5px);
+        }
+
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 8px;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: white;
+            font-size: 40px;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
 
         /* ESTILOS DE IMPRESIÓN PDF */
         @media print {
             header, .admin-toolbar, .breadcrumb, .stats-grid, .section-title, .search-box, #panel-seleccion, .btn-select, .card-count {
                 display: none !important;
             }
-            body { background: white !important; }
-            .container { max-width: 100% !important; width: 100% !important; padding: 0 !important; margin: 0 !important; }
-            .grid { 
-                display: grid !important; 
-                grid-template-columns: repeat(3, 1fr) !important; 
-                gap: 15px !important; 
+            body {
+                background: white !important;
+            }
+            .container {
+                max-width: 100% !important;
+                width: 100% !important;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .grid {
+                display: grid !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 15px !important;
                 margin-top: 20px !important;
             }
-            .card { 
-                border: 1px solid #eee !important; 
-                break-inside: avoid !important; 
+            .card {
+                border: 1px solid #eee !important;
+                break-inside: avoid !important;
                 box-shadow: none !important;
                 transform: none !important;
             }
-            .img-container img { opacity: 1 !important; }
-            .print-only { display: block !important; }
+            .img-container img {
+                opacity: 1 !important;
+            }
+            .print-only {
+                display: block !important;
+            }
         }
     </style>
 </head>
@@ -133,7 +425,7 @@
 </div>
 
 <div id="modalImg" class="modal" onclick="cerrarModal()">
-    <button class="close-modal">&times;</button>
+    <button class="close-modal">×</button>
     <img class="modal-content" id="imgFull" onclick="event.stopPropagation()">
 </div>
 
@@ -144,18 +436,17 @@
     let rutaActual = [{ id: "0", name: "Inicio" }];
     let seleccionados = JSON.parse(localStorage.getItem('bio_export_list')) || [];
 
-    // --- SISTEMA DE SELECCIÓN ---
     function toggleSeleccion(id, event) {
         event.stopPropagation();
         const strId = String(id);
         const index = seleccionados.indexOf(strId);
-        
+
         if (index > -1) {
             seleccionados.splice(index, 1);
         } else {
             seleccionados.push(strId);
         }
-        
+
         localStorage.setItem('bio_export_list', JSON.stringify(seleccionados));
         actualizarUI();
     }
@@ -163,14 +454,14 @@
     function actualizarUI() {
         const panel = document.getElementById('panel-seleccion');
         const conteo = document.getElementById('conteo-seleccion');
-        
+
         if (seleccionados.length > 0) {
             panel.style.display = 'flex';
             conteo.innerText = seleccionados.length;
         } else {
             panel.style.display = 'none';
         }
-        
+
         document.querySelectorAll('.btn-select').forEach(btn => {
             const id = btn.getAttribute('data-id');
             if (seleccionados.includes(String(id))) {
@@ -183,29 +474,24 @@
         });
     }
 
-    // --- FUNCIÓN DE IMPRESIÓN ASÍNCRONA ---
     async function imprimirPDF() {
         const galeria = document.getElementById('galeria');
         const itemsParaImprimir = CATALOGO_DATA.filter(i => seleccionados.includes(String(i.id)));
-        
+
         if (itemsParaImprimir.length === 0) return;
 
-        // Preparar UI para impresión
         document.getElementById('breadcrumb').style.display = 'none';
         document.getElementById('header-pdf').style.display = 'block';
-        const contenidoGuardado = galeria.innerHTML;
 
         galeria.innerHTML = `<div class="grid" id="grid-print"></div>`;
         const grid = document.getElementById('grid-print');
 
-        // Crear tarjetas y esperar carga de imágenes
         const promesasImagenes = itemsParaImprimir.map(item => {
             return new Promise((resolve) => {
                 const card = crearTarjeta(item);
-                // Limpieza de botones para el PDF
                 const btn = card.querySelector('.btn-select');
-                if(btn) btn.remove();
-                
+                if (btn) btn.remove();
+
                 grid.appendChild(card);
 
                 const img = card.querySelector('img');
@@ -218,27 +504,23 @@
             });
         });
 
-        // Esperamos a que todas las imágenes estén en memoria
         await Promise.all(promesasImagenes);
 
-        // Pequeño delay para que el motor de renderizado procese el Layout
         setTimeout(() => {
             window.print();
-            // Restaurar estado
-            location.reload();
+            document.getElementById('breadcrumb').style.display = 'block';
+            document.getElementById('header-pdf').style.display = 'none';
+            renderizar(rutaActual[rutaActual.length - 1].id);
         }, 800);
     }
 
     function limpiarSeleccion() {
-        if(confirm('¿Deseas vaciar tu lista de selección?')) {
+        if (confirm('¿Deseas vaciar tu lista de selección?')) {
             seleccionados = [];
             localStorage.removeItem('bio_export_list');
             actualizarUI();
-            location.reload();
         }
     }
-
-    // --- LÓGICA DE NAVEGACIÓN Y RENDER ---
 
     function contarDescendientes(parentId) {
         const hijos = CATALOGO_DATA.filter(i => String(i.parent_id) === String(parentId));
@@ -255,9 +537,9 @@
     function renderEstadisticas(contenedor) {
         const stats = {
             final: CATALOGO_DATA.filter(i => !CATALOGO_DATA.some(h => String(h.parent_id) === String(i.id))).length,
-            gen: CATALOGO_DATA.filter(i => (i.rank||"").toLowerCase() === 'genus').length,
-            fam: CATALOGO_DATA.filter(i => (i.rank||"").toLowerCase() === 'family').length,
-            ord: CATALOGO_DATA.filter(i => (i.rank||"").toLowerCase() === 'order').length
+            gen: CATALOGO_DATA.filter(i => (i.rank || "").toLowerCase() === 'genus').length,
+            fam: CATALOGO_DATA.filter(i => (i.rank || "").toLowerCase() === 'family').length,
+            ord: CATALOGO_DATA.filter(i => (i.rank || "").toLowerCase() === 'order').length
         };
         const statsDiv = document.createElement('div');
         statsDiv.className = 'stats-grid';
@@ -272,11 +554,12 @@
     function renderizar(parentId) {
         const galeria = document.getElementById('galeria');
         galeria.innerHTML = "";
-        
+
         if (String(parentId) === "0") {
             renderEstadisticas(galeria);
             const h2 = document.createElement('h2');
-            h2.className = "section-title"; h2.innerText = "Explorar por Taxones";
+            h2.className = "section-title";
+            h2.innerText = "Explorar por Taxones";
             galeria.appendChild(h2);
         }
 
@@ -291,7 +574,7 @@
         }
 
         if (String(parentId) === "0") renderSeccionRecientes(galeria);
-        
+
         document.getElementById('breadcrumb').innerHTML = rutaActual.map((n, i) => `<span onclick="irANivel(${i})">${n.name}</span>`).join(' / ');
         actualizarUI();
     }
@@ -301,14 +584,17 @@
         if (ultimos.length > 0) {
             const wrap = document.createElement('div');
             wrap.innerHTML = `<h2 class="section-title">Vistos recientemente</h2>`;
-            const grid = document.createElement('div'); grid.className = 'grid';
+            const grid = document.createElement('div');
+            grid.className = 'grid';
             ultimos.forEach(item => grid.appendChild(crearTarjeta(item)));
-            wrap.appendChild(grid); contenedor.appendChild(wrap);
+            wrap.appendChild(grid);
+            contenedor.appendChild(wrap);
         }
     }
 
     function renderizadoNormal(parentId, contenedor) {
-        const grid = document.createElement('div'); grid.className = 'grid';
+        const grid = document.createElement('div');
+        grid.className = 'grid';
         const hijos = CATALOGO_DATA.filter(i => String(i.parent_id) === String(parentId));
         ordenarAlfabeticamente(hijos).forEach(item => grid.appendChild(crearTarjeta(item)));
         contenedor.appendChild(grid);
@@ -320,13 +606,15 @@
         const finales = hijos.filter(h => !CATALOGO_DATA.some(i => String(i.parent_id) === String(h.id)));
 
         if (finales.length > 0) {
-            const grid = document.createElement('div'); grid.className = 'grid';
+            const grid = document.createElement('div');
+            grid.className = 'grid';
             ordenarAlfabeticamente(finales).forEach(e => grid.appendChild(crearTarjeta(e)));
             contenedorDestino.appendChild(grid);
         }
 
         ordenarAlfabeticamente(intermedios).forEach(tax => {
-            const divNivel = document.createElement('div'); divNivel.className = 'nivel-taxonomico';
+            const divNivel = document.createElement('div');
+            divNivel.className = 'nivel-taxonomico';
             divNivel.innerHTML = `<div class="titulo-tax"><span>${tax.rank}: ${tax.name}</span><span style="color:var(--primary); font-size:0.8rem;">${contarDescendientes(tax.id)} registros</span></div>`;
             renderizadoJerarquico(tax.id, divNivel);
             contenedorDestino.appendChild(divNivel);
@@ -335,27 +623,32 @@
 
     function crearTarjeta(item) {
         const tieneHijos = CATALOGO_DATA.some(i => String(i.parent_id) === String(item.id));
-        const card = document.createElement('div'); card.className = 'card';
+        const card = document.createElement('div');
+        card.className = 'card';
         card.setAttribute('data-id', item.id);
         const imgSrc = `${CONFIG.carpeta}${item.id}${CONFIG.extension}`;
-        
-        // Botón "+"
+
         const isSel = seleccionados.includes(String(item.id));
-        const btnHtml = `<button class="btn-select ${isSel?'active':''}" data-id="${item.id}" onclick="toggleSeleccion('${item.id}', event)">${isSel?'✓':'+'}</button>`;
-        card.innerHTML = btnHtml;
+        const btn = document.createElement('button');
+        btn.className = `btn-select ${isSel ? 'active' : ''}`;
+        btn.setAttribute('data-id', item.id);
+        btn.innerText = isSel ? '✓' : '+';
+        btn.onclick = (e) => toggleSeleccion(item.id, e);
+        card.appendChild(btn);
 
         if (tieneHijos) {
             card.onclick = () => navegar(item.id, item.name);
-            const badge = document.createElement('div'); badge.className = 'card-count';
-            badge.innerText = contarDescendientes(item.id); 
+            const badge = document.createElement('div');
+            badge.className = 'card-count';
+            badge.innerText = contarDescendientes(item.id);
             card.appendChild(badge);
         } else {
             card.onclick = () => abrirModal(imgSrc);
         }
 
         const esItalic = ['genus', 'species', 'subspecies'].includes((item.rank || "").toLowerCase());
-        
-        card.innerHTML += `
+
+        card.insertAdjacentHTML('beforeend', `
             <div class="img-container">
                 <img src="${imgSrc}" loading="lazy" onload="this.classList.add('loaded')" 
                      onerror="this.src='https://placehold.co/400x300?text=S/F'; this.classList.add('loaded');">
@@ -364,32 +657,32 @@
                 <span class="rank-label">${item.rank || 'Taxón'}</span>
                 <span class="name ${esItalic ? 'italic' : ''}">${item.name}</span>
                 <span class="obs-id">ID: ${item.id}</span>
-            </div>`;
+            </div>`);
         return card;
     }
 
-    function abrirModal(src) { 
-        document.getElementById('modalImg').style.display = "flex"; 
-        document.getElementById('imgFull').src = src; 
-        document.body.style.overflow = "hidden"; 
+    function abrirModal(src) {
+        document.getElementById('modalImg').style.display = "flex";
+        document.getElementById('imgFull').src = src;
+        document.body.style.overflow = "hidden";
     }
-    
-    function cerrarModal() { 
-        document.getElementById('modalImg').style.display = "none"; 
-        document.body.style.overflow = "auto"; 
+
+    function cerrarModal() {
+        document.getElementById('modalImg').style.display = "none";
+        document.body.style.overflow = "auto";
     }
 
     document.addEventListener('keydown', (e) => { if (e.key === "Escape") cerrarModal(); });
 
-    function navegar(id, name) { 
-        rutaActual.push({ id, name }); 
-        renderizar(id); 
-        window.scrollTo({top: 0, behavior: 'smooth'}); 
+    function navegar(id, name) {
+        rutaActual.push({ id, name });
+        renderizar(id);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function irANivel(index) { 
-        rutaActual = rutaActual.slice(0, index + 1); 
-        renderizar(rutaActual[rutaActual.length - 1].id); 
+    function irANivel(index) {
+        rutaActual = rutaActual.slice(0, index + 1);
+        renderizar(rutaActual[rutaActual.length - 1].id);
     }
 
     function buscar() {
@@ -399,16 +692,17 @@
 
         document.getElementById('breadcrumb').innerHTML = `<span>Buscando:</span> "${term}" <span onclick="irANivel(${rutaActual.length - 1})" style="margin-left:10px; font-size:0.7rem;">(Volver)</span>`;
         galeria.innerHTML = "";
-        const filtrados = CATALOGO_DATA.filter(i => 
-            (i.name||"").toLowerCase().includes(term) || 
-            String(i.id).includes(term) || 
-            (i.rank||"").toLowerCase().includes(term)
+        const filtrados = CATALOGO_DATA.filter(i =>
+            (i.name || "").toLowerCase().includes(term) ||
+            String(i.id).includes(term) ||
+            (i.rank || "").toLowerCase().includes(term)
         );
-        
-        if(filtrados.length === 0) {
+
+        if (filtrados.length === 0) {
             galeria.innerHTML = `<p style="text-align:center; padding: 50px; color: var(--text-muted);">No se encontraron resultados.</p>`;
         } else {
-            const grid = document.createElement('div'); grid.className = 'grid';
+            const grid = document.createElement('div');
+            grid.className = 'grid';
             ordenarAlfabeticamente(filtrados).slice(0, 100).forEach(item => grid.appendChild(crearTarjeta(item)));
             galeria.appendChild(grid);
         }
