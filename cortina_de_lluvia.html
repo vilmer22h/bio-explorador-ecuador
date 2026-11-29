@@ -1,0 +1,1278 @@
+<!-- Fragmento autocontenido para entrada de Blogger: ¡Ahí viene la cortina de lluvia! -->
+<div id="cortina-lluvia-blogger" class="clb-root">
+  <style>
+    /* Estilos encapsulados exclusivamente dentro de #cortina-lluvia-blogger */
+    #cortina-lluvia-blogger {
+      --clb-bg: #FFFFFF;
+      --clb-surface-subtle: #F7FAF8;
+      --clb-border-hairline: #E5ECE8;
+      --clb-emerald: #1B8754;
+      --clb-emerald-vivid: #1E8E5A;
+      --clb-emerald-deep: #13653E;
+      --clb-emerald-soft: #E6F4ED;
+      --clb-emerald-tint: #F2F9F5;
+      --clb-ink: #18221D;
+      --clb-ink-muted: #42524B;
+      --clb-ink-subtle: #6D7C75;
+
+      background-color: var(--clb-bg);
+      color: var(--clb-ink);
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.72;
+      padding: 12px 4px 28px;
+      margin: 0 auto;
+      max-width: 980px;
+      box-sizing: border-box;
+    }
+
+    @media (min-width: 640px) {
+      #cortina-lluvia-blogger {
+        padding: 20px 12px 36px;
+      }
+    }
+
+    /* Separación editorial fluida entre bloques sobre fondo blanco continuo */
+    #cortina-lluvia-blogger .clb-section {
+      padding: 28px 0;
+      border-bottom: 1px solid var(--clb-border-hairline);
+    }
+
+    #cortina-lluvia-blogger .clb-section:first-of-type {
+      padding-top: 8px;
+    }
+
+    #cortina-lluvia-blogger .clb-section:last-of-type {
+      border-bottom: none;
+      padding-bottom: 8px;
+    }
+
+    #cortina-lluvia-blogger .clb-eyebrow {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--clb-emerald);
+      margin-bottom: 6px;
+    }
+
+    #cortina-lluvia-blogger .clb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background-color: var(--clb-emerald-soft);
+      color: var(--clb-emerald-deep);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    #cortina-lluvia-blogger .clb-title-hero {
+      margin: 14px 0 16px;
+      font-size: 32px;
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--clb-ink);
+    }
+
+    @media (min-width: 640px) {
+      #cortina-lluvia-blogger .clb-title-hero {
+        font-size: 46px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-title-section {
+      margin: 0 0 10px;
+      font-size: 23px;
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--clb-ink);
+    }
+
+    @media (min-width: 640px) {
+      #cortina-lluvia-blogger .clb-title-section {
+        font-size: 28px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-title-sub {
+      margin: 4px 0 6px;
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 700;
+      color: var(--clb-ink);
+    }
+
+    #cortina-lluvia-blogger .clb-lead {
+      margin: 0 0 18px;
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--clb-ink-muted);
+    }
+
+    #cortina-lluvia-blogger .clb-text {
+      margin: 0 0 15px;
+      font-size: 15.5px;
+      line-height: 1.75;
+      color: var(--clb-ink-muted);
+    }
+
+    #cortina-lluvia-blogger .clb-text:last-child {
+      margin-bottom: 0;
+    }
+
+    #cortina-lluvia-blogger .clb-text strong,
+    #cortina-lluvia-blogger .clb-lead strong {
+      color: var(--clb-ink);
+      font-weight: 600;
+    }
+
+    #cortina-lluvia-blogger .clb-accent {
+      color: var(--clb-emerald);
+    }
+
+    #cortina-lluvia-blogger .clb-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--clb-ink-muted);
+    }
+
+    #cortina-lluvia-blogger .clb-btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 14px;
+      background-color: var(--clb-emerald);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.12s ease;
+    }
+
+    #cortina-lluvia-blogger .clb-btn-primary:hover {
+      background-color: var(--clb-emerald-vivid);
+    }
+
+    #cortina-lluvia-blogger .clb-btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    #cortina-lluvia-blogger .clb-btn-sound {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      border-radius: 14px;
+      background-color: var(--clb-emerald-tint);
+      color: var(--clb-emerald-deep);
+      border: 1px solid rgba(27, 135, 84, 0.25);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.12s ease;
+    }
+
+    #cortina-lluvia-blogger .clb-btn-sound:hover {
+      background-color: var(--clb-emerald-soft);
+    }
+
+    #cortina-lluvia-blogger .clb-btn-sound:active {
+      transform: scale(0.98);
+    }
+
+    #cortina-lluvia-blogger .clb-sound-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background-color: var(--clb-ink-subtle);
+      flex-shrink: 0;
+    }
+
+    #cortina-lluvia-blogger .clb-sound-dot.is-active {
+      background-color: var(--clb-emerald);
+      box-shadow: 0 0 0 4px rgba(27, 135, 84, 0.22);
+    }
+
+    /* Simulador visual abierto sobre fondo blanco */
+    #cortina-lluvia-blogger .clb-sim-header {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 768px) {
+      #cortina-lluvia-blogger .clb-sim-header {
+        flex-direction: row;
+        align-items: flex-end;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      border-radius: 18px;
+      overflow: hidden;
+      background-color: #EDF4F0;
+    }
+
+    @media (min-width: 640px) {
+      #cortina-lluvia-blogger .clb-canvas-wrap {
+        height: 320px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      #cortina-lluvia-blogger .clb-canvas-wrap {
+        height: 360px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-canvas-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    #cortina-lluvia-blogger .clb-canvas-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background-color: rgba(255, 255, 255, 0.94);
+      border-radius: 12px;
+      padding: 8px 13px;
+      max-width: 86%;
+      box-shadow: 0 2px 10px rgba(24, 34, 29, 0.06);
+    }
+
+    #cortina-lluvia-blogger .clb-canvas-badge-kicker {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      color: var(--clb-emerald);
+    }
+
+    #cortina-lluvia-blogger .clb-canvas-badge-title {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--clb-ink);
+    }
+
+    /* Controles de distancia integrados sin caja pesada */
+    #cortina-lluvia-blogger .clb-slider-strip {
+      padding: 16px 2px 4px;
+    }
+
+    #cortina-lluvia-blogger .clb-slider-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--clb-ink-muted);
+      margin-bottom: 10px;
+    }
+
+    #cortina-lluvia-blogger .clb-distance-chip {
+      background-color: var(--clb-emerald);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    #cortina-lluvia-blogger input[type="range"].clb-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: #DCE8E1;
+      outline: none;
+      cursor: pointer;
+    }
+
+    #cortina-lluvia-blogger input[type="range"].clb-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--clb-emerald);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(27, 135, 84, 0.42);
+      cursor: pointer;
+    }
+
+    #cortina-lluvia-blogger input[type="range"].clb-range::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--clb-emerald);
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(27, 135, 84, 0.42);
+      cursor: pointer;
+    }
+
+    #cortina-lluvia-blogger .clb-slider-hints {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 11.5px;
+      color: var(--clb-ink-subtle);
+      font-weight: 500;
+    }
+
+    /* Crónica + Línea de tiempo sonora abierta en dos columnas fluidas */
+    #cortina-lluvia-blogger .clb-chronicle-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      #cortina-lluvia-blogger .clb-chronicle-grid {
+        grid-template-columns: 1.25fr 1fr;
+        gap: 36px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-phase-panel {
+      border-top: 1px solid var(--clb-border-hairline);
+      padding-top: 20px;
+    }
+
+    @media (min-width: 920px) {
+      #cortina-lluvia-blogger .clb-phase-panel {
+        border-top: none;
+        border-left: 1px solid var(--clb-border-hairline);
+        padding-top: 0;
+        padding-left: 28px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-phase-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 14px 0 16px;
+    }
+
+    #cortina-lluvia-blogger .clb-phase-btn {
+      width: 100%;
+      text-align: left;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background-color: transparent;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    #cortina-lluvia-blogger .clb-phase-btn:hover {
+      background-color: var(--clb-surface-subtle);
+    }
+
+    #cortina-lluvia-blogger .clb-phase-btn.is-active {
+      background-color: var(--clb-emerald-tint);
+      border-color: rgba(27, 135, 84, 0.25);
+    }
+
+    #cortina-lluvia-blogger .clb-phase-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background-color: #EDF2EF;
+      color: var(--clb-ink);
+      font-size: 12px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    #cortina-lluvia-blogger .clb-phase-btn.is-active .clb-phase-num {
+      background-color: var(--clb-emerald);
+      color: #FFFFFF;
+    }
+
+    #cortina-lluvia-blogger .clb-phase-title {
+      display: block;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--clb-ink);
+    }
+
+    #cortina-lluvia-blogger .clb-phase-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--clb-ink-muted);
+    }
+
+    #cortina-lluvia-blogger .clb-phase-detail {
+      border-left: 3px solid var(--clb-emerald);
+      padding: 6px 0 6px 14px;
+    }
+
+    #cortina-lluvia-blogger .clb-phase-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    /* Cuatro curiosidades abiertas sobre fondo blanco (sin rectángulos con borde) */
+    #cortina-lluvia-blogger .clb-four-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    @media (min-width: 580px) {
+      #cortina-lluvia-blogger .clb-four-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px 24px;
+      }
+    }
+
+    @media (min-width: 960px) {
+      #cortina-lluvia-blogger .clb-four-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-feature-item {
+      background-color: transparent;
+      display: flex;
+      flex-direction: column;
+    }
+
+    #cortina-lluvia-blogger .clb-feature-art {
+      height: 146px;
+      background-color: var(--clb-surface-subtle);
+      border-radius: 16px;
+      padding: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+
+    #cortina-lluvia-blogger .clb-feature-art svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    /* Laboratorio comparativo Virga vs Lluvia al suelo sobre blanco */
+    #cortina-lluvia-blogger .clb-lab-top {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    @media (min-width: 768px) {
+      #cortina-lluvia-blogger .clb-lab-top {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-seg-control {
+      display: inline-flex;
+      background-color: var(--clb-surface-subtle);
+      border-radius: 14px;
+      padding: 4px;
+      gap: 4px;
+      align-self: flex-start;
+    }
+
+    #cortina-lluvia-blogger .clb-seg-btn {
+      padding: 8px 15px;
+      border-radius: 11px;
+      border: none;
+      background: transparent;
+      color: var(--clb-ink-muted);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    #cortina-lluvia-blogger .clb-seg-btn.is-active {
+      background-color: var(--clb-emerald);
+      color: #FFFFFF;
+    }
+
+    #cortina-lluvia-blogger .clb-lab-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      #cortina-lluvia-blogger .clb-lab-grid {
+        grid-template-columns: 1.35fr 1fr;
+      }
+    }
+
+    #cortina-lluvia-blogger .clb-lab-stage {
+      background-color: var(--clb-surface-subtle);
+      border-radius: 18px;
+      padding: 10px;
+    }
+
+    #cortina-lluvia-blogger .clb-lab-stage svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+    }
+
+    #cortina-lluvia-blogger .clb-lab-copy {
+      padding: 4px 0;
+    }
+
+    @keyframes clbFallNormal {
+      0% { transform: translateY(-6px); opacity: 0; }
+      20% { opacity: 0.92; }
+      85% { opacity: 0.92; }
+      100% { transform: translateY(112px); opacity: 0; }
+    }
+
+    @keyframes clbFallVirga {
+      0% { transform: translateY(-6px); opacity: 0; }
+      25% { opacity: 0.9; }
+      60% { opacity: 0.25; }
+      75% { transform: translateY(68px); opacity: 0; }
+      100% { transform: translateY(68px); opacity: 0; }
+    }
+
+    #cortina-lluvia-blogger .clb-drop-normal {
+      animation: clbFallNormal 1.25s linear infinite;
+    }
+
+    #cortina-lluvia-blogger .clb-drop-virga {
+      animation: clbFallVirga 1.25s linear infinite;
+    }
+
+    /* Cierre editorial limpio sobre blanco */
+    #cortina-lluvia-blogger .clb-closing-quote {
+      border-left: 4px solid var(--clb-emerald);
+      padding-left: 18px;
+    }
+  </style>
+
+  <!-- 1. TÍTULO PRINCIPAL E INTRODUCCIÓN CONTINUA -->
+  <div class="clb-section">
+    <div class="clb-meta-row">
+      <span>Por <strong style="color:#18221D;">Vilmer Herrera</strong></span>
+      <span>·</span>
+      <span style="color:#1B8754;font-weight:700;">La Crespa</span>
+    </div>
+
+    <h2 class="clb-title-hero">
+      ¡Ahí viene la <span class="clb-accent">cortina de lluvia</span>!
+    </h2>
+
+    <p class="clb-lead">
+      En los alrededores de <strong>La Crespa</strong>, aprender a reconocer el avance de una lluvia localizada es leer el cielo y el viento antes de mojarse. Esa franja grisácea y translúcida que conecta la nube oscura con el suelo —también llamada <strong>visillo de precipitación</strong>— anuncia el chaparrón mucho antes de que caigan las primeras gotas cerca de casa.
+    </p>
+
+    <div>
+      <a href="#clb-simulador-anchor" class="clb-btn-primary">
+        <span>Observar y escuchar la cortina</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- 2. SIMULADOR VISUAL Y SONORO EN TIEMPO REAL -->
+  <div id="clb-simulador-anchor" class="clb-section">
+    <div class="clb-sim-header">
+      <div>
+        <span class="clb-eyebrow">Simulación interactiva</span>
+        <h3 class="clb-title-section">Cómo avanza la cortina sobre el paisaje</h3>
+        <p class="clb-text" style="max-width:640px;">
+          Mueve el deslizador para acercar o alejar la cortina de lluvia y activa el audio ambiental generado con Web Audio API.
+        </p>
+      </div>
+
+      <button type="button" class="clb-btn-sound" data-clb-sound-toggle>
+        <span class="clb-sound-dot" data-clb-sound-dot></span>
+        <span data-clb-sound-label>Activar sonido ambiental</span>
+      </button>
+    </div>
+
+    <div class="clb-canvas-wrap">
+      <canvas data-clb-canvas></canvas>
+      <div class="clb-canvas-badge">
+        <span class="clb-canvas-badge-kicker" data-clb-stage-kicker>AVANZANDO HACIA EL VALLE</span>
+        <span class="clb-canvas-badge-title" data-clb-stage-title>Murmullo creciente y oscurecimiento progresivo</span>
+      </div>
+    </div>
+
+    <div class="clb-slider-strip">
+      <div class="clb-slider-top">
+        <span>Lejos en el horizonte</span>
+        <span class="clb-distance-chip" data-clb-distance-chip>Distancia: 55% · Acercándose</span>
+        <span>Justo encima</span>
+      </div>
+      <input
+        type="range"
+        min="0"
+        max="100"
+        value="55"
+        aria-label="Distancia de la cortina de lluvia"
+        class="clb-range"
+        data-clb-distance-slider
+      />
+      <div class="clb-slider-hints">
+        <span>Frente de ráfaga y brisa fresca</span>
+        <span>Murmullo como río lejano</span>
+        <span>Repiqueteo directo</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. CRÓNICA DEL ARTÍCULO + LÍNEA DE TIEMPO DE 3 FASES -->
+  <div class="clb-section">
+    <div class="clb-chronicle-grid">
+      <div>
+        <span class="clb-eyebrow">Crónica de campo · La Crespa</span>
+        <h3 class="clb-title-section">
+          Cuando el horizonte se oscurece y la lluvia se anuncia antes de verse
+        </h3>
+
+        <p class="clb-text">
+          Quienes observamos el cielo en <strong>La Crespa</strong> reconocemos enseguida ese instante en que la luz cambia. A lo lejos, colgando de una nube cargada, aparece una franja grisácea y translúcida que une la nube con la tierra: es la <strong>cortina de lluvia</strong>, también conocida como <strong>visillo de precipitación</strong>. A diferencia de una llovizna dispersa, es una descarga localizada que vuelve opaco el horizonte mientras otros sectores pueden seguir iluminados.
+        </p>
+
+        <p class="clb-text">
+          Incluso cuando los cerros, los árboles o las paredes impiden ver la nube, el entorno avisa de su llegada por el aire y el sonido en una secuencia muy característica.
+        </p>
+
+        <p class="clb-text">
+          Primero llega el <strong>frente de ráfaga</strong>: una bocanada de aire más fresco que agita árboles y matorrales antes de que empiece a llover. Luego se escucha un <strong>murmullo lejano</strong> —como un zumbido sordo o un río caudaloso— que crece al acercarse el agua. Finalmente llega el <strong>repiqueteo</strong> directo de las gotas sobre techos, hojas y tierra.
+        </p>
+      </div>
+
+      <div class="clb-phase-panel">
+        <span class="clb-eyebrow">Secuencia sensorial y sonora</span>
+        <h3 class="clb-title-sub" style="font-size:20px;">Cómo se escucha antes de verse</h3>
+        <p class="clb-text" style="font-size:13.5px;">
+          Elige una etapa para ver su detalle y ajustar la mezcla del sonido ambiental.
+        </p>
+
+        <div class="clb-phase-list" role="tablist" aria-label="Tres fases de percepción de la lluvia">
+          <button type="button" class="clb-phase-btn is-active" data-clb-phase="1">
+            <span class="clb-phase-num">1</span>
+            <span>
+              <span class="clb-phase-title">Frente de ráfaga</span>
+              <span class="clb-phase-sub">Aire más fresco que agita árboles y matorrales</span>
+            </span>
+          </button>
+
+          <button type="button" class="clb-phase-btn" data-clb-phase="2">
+            <span class="clb-phase-num">2</span>
+            <span>
+              <span class="clb-phase-title">Murmullo lejano</span>
+              <span class="clb-phase-sub">Zumbido sordo similar a un río caudaloso</span>
+            </span>
+          </button>
+
+          <button type="button" class="clb-phase-btn" data-clb-phase="3">
+            <span class="clb-phase-num">3</span>
+            <span>
+              <span class="clb-phase-title">Repiqueteo</span>
+              <span class="clb-phase-sub">Impacto directo de las gotas en techos, hojas y tierra</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="clb-phase-detail">
+          <div class="clb-phase-meta">
+            <span class="clb-accent" data-clb-phase-tag>FASE 1 · FRENTE DE RÁFAGA</span>
+            <span style="color:#6D7C75;" data-clb-phase-cue>Primer aviso del viento</span>
+          </div>
+          <p class="clb-text" style="font-size:13.5px;" data-clb-phase-desc>
+            Llega primero una ráfaga de aire notablemente más fresco que sacude las copas de los árboles y mueve los matorrales antes de caer la primera gota: es el frente de ráfaga anunciando la llegada del aguacero.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. CUATRO CURIOSIDADES ILUSTRADAS CON SVG SOBRE FONDO BLANCO -->
+  <div class="clb-section">
+    <span class="clb-eyebrow">Física y meteorología cotidiana</span>
+    <h3 class="clb-title-section">Cuatro curiosidades detrás de la cortina</h3>
+    <p class="clb-text" style="max-width:640px;">
+      Procesos físicos que acompañan el avance de una descarga de lluvia sobre el campo y el valle.
+    </p>
+
+    <div class="clb-four-grid">
+      <!-- Curiosidad 1 -->
+      <div class="clb-feature-item">
+        <div class="clb-feature-art">
+          <svg viewBox="0 0 240 150" aria-label="Ilustración de bombas de aire frío">
+            <path d="M55,44 C46,44 40,37 44,29 C48,21 58,20 66,24 C73,12 94,9 109,16 C121,7 143,7 156,16 C168,11 182,16 184,27 C186,36 177,44 166,44 Z" fill="#334E68"/>
+            <path d="M120,50 V106" stroke="#1B8754" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M111,97 L120,108 L129,97" stroke="#1B8754" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M108,118 H52 M62,110 L50,118 L62,126" stroke="#1E8E5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M132,118 H188 M178,110 L190,118 L178,126" stroke="#1E8E5A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <rect x="10" y="132" width="220" height="10" rx="5" fill="#1B8754" opacity="0.25"/>
+          </svg>
+        </div>
+        <span class="clb-eyebrow" style="margin-bottom:2px;">Curiosidad 01</span>
+        <h4 class="clb-title-sub">Bombas de aire frío</h4>
+        <p class="clb-text" style="font-size:13.5px;">
+          La lluvia arrastra aire frío desde niveles altos; al chocar contra el suelo se expande hacia los lados y provoca ráfagas repentinas y un descenso brusco de temperatura.
+        </p>
+      </div>
+
+      <!-- Curiosidad 2 -->
+      <div class="clb-feature-item">
+        <div class="clb-feature-art">
+          <svg viewBox="0 0 240 150" aria-label="Ilustración del truco de perspectiva">
+            <rect x="35" y="24" width="170" height="26" rx="13" fill="#486581"/>
+            <g stroke="#9FB3C8" stroke-width="1.5" stroke-dasharray="3 4">
+              <line x1="60" y1="53" x2="54" y2="105"/>
+              <line x1="80" y1="53" x2="74" y2="105"/>
+            </g>
+            <polygon points="122,50 185,50 172,122 109,122" fill="#1B8754" opacity="0.28"/>
+            <path d="M88,88 H164 M154,80 L166,88 L154,96" stroke="#1B8754" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M10,126 Q120,118 230,126 V142 H10 Z" fill="#1B8754" opacity="0.25"/>
+          </svg>
+        </div>
+        <span class="clb-eyebrow" style="margin-bottom:2px;">Curiosidad 02</span>
+        <h4 class="clb-title-sub">El truco de la perspectiva</h4>
+        <p class="clb-text" style="font-size:13.5px;">
+          La cortina puede parecer que se mueve más rápido que la nube porque la descarga de lluvia ocurre o se intensifica en un sector mientras la nube cambia o se disipa en otro.
+        </p>
+      </div>
+
+      <!-- Curiosidad 3 -->
+      <div class="clb-feature-item">
+        <div class="clb-feature-art">
+          <svg viewBox="0 0 240 150" aria-label="Ilustración del fenómeno virga">
+            <defs>
+              <linearGradient id="clbVirgaGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1B8754" stop-opacity="0.65"/>
+                <stop offset="100%" stop-color="#1B8754" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M62,42 C53,42 47,35 51,27 C55,19 65,18 73,22 C80,10 101,7 116,14 C128,5 150,5 163,14 C175,9 189,14 191,25 C193,34 184,42 173,42 Z" fill="#334E68"/>
+            <polygon points="78,44 166,44 150,98 94,98" fill="url(#clbVirgaGrad)"/>
+            <line x1="40" y1="104" x2="200" y2="104" stroke="#B45309" stroke-width="1.5" stroke-dasharray="4 4"/>
+            <path d="M10,126 Q120,119 230,126 V142 H10 Z" fill="#D97706" opacity="0.25"/>
+          </svg>
+        </div>
+        <span class="clb-eyebrow" style="margin-bottom:2px;">Curiosidad 03</span>
+        <h4 class="clb-title-sub">La ilusión del agua que desaparece</h4>
+        <p class="clb-text" style="font-size:13.5px;">
+          Cuando las gotas se evaporan en una capa de aire seco antes de tocar el suelo se forma la <strong>virga</strong>: un velo gris a lo lejos que deja seca la superficie justo debajo.
+        </p>
+      </div>
+
+      <!-- Curiosidad 4 -->
+      <div class="clb-feature-item">
+        <div class="clb-feature-art">
+          <svg viewBox="0 0 240 150" aria-label="Ilustración del petricor">
+            <g stroke="#1B8754" stroke-width="2.5" stroke-linecap="round" fill="none">
+              <path d="M84,108 C75,90 95,80 86,58 C80,43 92,32 88,20"/>
+              <path d="M120,108 C111,88 132,76 122,52 C116,36 128,24 124,14"/>
+              <path d="M156,108 C147,90 167,80 158,58 C152,43 164,32 160,20"/>
+            </g>
+            <circle cx="102" cy="105" r="3" fill="#1E8E5A"/>
+            <circle cx="138" cy="105" r="3" fill="#1E8E5A"/>
+            <path d="M10,122 Q120,114 230,122 V142 H10 Z" fill="#1B8754" opacity="0.32"/>
+          </svg>
+        </div>
+        <span class="clb-eyebrow" style="margin-bottom:2px;">Curiosidad 04</span>
+        <h4 class="clb-title-sub">El festival del petricor</h4>
+        <p class="clb-text" style="font-size:13.5px;">
+          Al caer sobre suelos secos y vegetación, las gotas liberan compuestos orgánicos y aceites naturales que el viento esparce, generando el olor característico a tierra mojada.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. LABORATORIO COMPARATIVO: CORTINA DE LLUVIA VS. VIRGA -->
+  <div class="clb-section">
+    <div class="clb-lab-top">
+      <div>
+        <span class="clb-eyebrow">Comparador visual</span>
+        <h3 class="clb-title-section">Cortina de lluvia que llega al suelo vs. Virga</h3>
+        <p class="clb-text">
+          Alterna entre ambos estados para comparar qué ocurre cuando la precipitación alcanza el suelo o cuando se evapora en el aire.
+        </p>
+      </div>
+
+      <div class="clb-seg-control" role="group" aria-label="Comparar lluvia al suelo y virga">
+        <button type="button" class="clb-seg-btn is-active" data-clb-mode="ground">
+          Llega al suelo
+        </button>
+        <button type="button" class="clb-seg-btn" data-clb-mode="virga">
+          Fenómeno Virga
+        </button>
+      </div>
+    </div>
+
+    <div class="clb-lab-grid">
+      <div class="clb-lab-stage">
+        <svg viewBox="0 0 420 185" aria-label="Comparador visual entre lluvia que llega al suelo y virga">
+          <rect width="420" height="185" rx="10" fill="#EBF3EE"/>
+          <rect x="0" y="96" width="420" height="52" fill="#FEF3C7" opacity="0" data-clb-dry-layer style="transition:opacity 0.25s ease;"/>
+          <text x="210" y="125" fill="#92400E" font-family="Inter, sans-serif" font-size="11" font-weight="700" text-anchor="middle" opacity="0" data-clb-dry-label style="transition:opacity 0.25s ease;">
+            Capa de aire seco: las gotas se evaporan antes de bajar
+          </text>
+
+          <g stroke="#1B8754" stroke-width="2.4" stroke-linecap="round">
+            <line x1="125" y1="52" x2="121" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0s"/>
+            <line x1="160" y1="52" x2="156" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0.25s"/>
+            <line x1="195" y1="52" x2="191" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0.5s"/>
+            <line x1="230" y1="52" x2="226" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0.15s"/>
+            <line x1="265" y1="52" x2="261" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0.4s"/>
+            <line x1="300" y1="52" x2="296" y2="66" class="clb-drop-normal" data-clb-drop style="animation-delay:0.65s"/>
+          </g>
+
+          <path d="M105,54 C92,54 84,44 89,34 C94,24 108,22 118,27 C128,12 156,8 176,17 C192,6 222,6 238,17 C254,10 276,14 284,26 C298,22 314,30 316,42 C317,50 308,54 296,54 Z" fill="#2C3E35"/>
+
+          <path d="M0,152 Q210,142 420,152 V185 H0 Z" fill="#1B8754" data-clb-ground style="transition:fill 0.25s ease;"/>
+          <text x="210" y="171" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle" data-clb-ground-label>
+            Precipitación completa: moja el suelo y despierta el petricor
+          </text>
+        </svg>
+      </div>
+
+      <div class="clb-lab-copy">
+        <span class="clb-pill" style="margin-bottom:10px;" data-clb-lab-badge>Cortina de lluvia efectiva</span>
+        <h4 class="clb-title-sub" style="font-size:20px;" data-clb-lab-title>La lluvia alcanza la tierra</h4>
+        <p class="clb-text" style="font-size:14.5px;" data-clb-lab-desc>
+          La columna de gotas atraviesa la atmósfera sin evaporarse por completo, oscurece el sector del paisaje y llega al suelo de La Crespa refrescando el aire y liberando el aroma del petricor.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. CIERRE DEL ARTÍCULO SOBRE FONDO BLANCO -->
+  <div class="clb-section">
+    <div class="clb-closing-quote">
+      <span class="clb-eyebrow">La lluvia es vida</span>
+      <p class="clb-text" style="font-size:16px;">
+        En los alrededores de <strong>La Crespa</strong>, cada cortina de lluvia sostiene la vida de plantas, animales y personas: refresca la jornada, nutre la tierra y nos invita a mirar el horizonte con gratitud. Cuando veas avanzar ese visillo gris sobre el campo, dilo con alegría: <strong style="color:#13653E;">«¡Ahí viene la cortina de lluvia!»</strong>.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.getElementById('cortina-lluvia-blogger');
+      if (!root || root.dataset.clbInitialized === 'true') return;
+      root.dataset.clbInitialized = 'true';
+
+      /* 1. MOTOR DE AUDIO AMBIENTAL (WEB AUDIO API) */
+      let audioCtx = null;
+      let masterGain = null;
+      let windGain = null;
+      let rumbleGain = null;
+      let patterGain = null;
+      let isSoundOn = false;
+
+      function initAudio() {
+        if (audioCtx) return;
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+
+        audioCtx = new AudioContextClass();
+        const len = audioCtx.sampleRate * 3;
+        const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+        const data = buf.getChannelData(0);
+        let b0 = 0, b1 = 0, b2 = 0, b3 = 0, b4 = 0, b5 = 0, b6 = 0;
+
+        for (let i = 0; i < len; i++) {
+          const white = Math.random() * 2 - 1;
+          b0 = 0.99886 * b0 + white * 0.0555179;
+          b1 = 0.99332 * b1 + white * 0.0750759;
+          b2 = 0.96900 * b2 + white * 0.1538520;
+          b3 = 0.86650 * b3 + white * 0.3104856;
+          b4 = 0.55000 * b4 + white * 0.5329522;
+          b5 = -0.7616 * b5 - white * 0.0168980;
+          data[i] = (b0 + b1 + b2 + b3 + b4 + b5 + b6 + white * 0.5362) * 0.035;
+          b6 = white * 0.115926;
+        }
+
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.0001;
+        masterGain.connect(audioCtx.destination);
+
+        const windSrc = audioCtx.createBufferSource();
+        windSrc.buffer = buf;
+        windSrc.loop = true;
+        const windFilter = audioCtx.createBiquadFilter();
+        windFilter.type = 'bandpass';
+        windFilter.frequency.value = 480;
+        windFilter.Q.value = 2.2;
+        windGain = audioCtx.createGain();
+        windGain.gain.value = 0.5;
+        windSrc.connect(windFilter);
+        windFilter.connect(windGain);
+        windGain.connect(masterGain);
+        windSrc.start();
+
+        const rumbleSrc = audioCtx.createBufferSource();
+        rumbleSrc.buffer = buf;
+        rumbleSrc.loop = true;
+        const rumbleFilter = audioCtx.createBiquadFilter();
+        rumbleFilter.type = 'lowpass';
+        rumbleFilter.frequency.value = 320;
+        rumbleGain = audioCtx.createGain();
+        rumbleGain.gain.value = 0.5;
+        rumbleSrc.connect(rumbleFilter);
+        rumbleFilter.connect(rumbleGain);
+        rumbleGain.connect(masterGain);
+        rumbleSrc.start();
+
+        const patterSrc = audioCtx.createBufferSource();
+        patterSrc.buffer = buf;
+        patterSrc.loop = true;
+        const patterFilter = audioCtx.createBiquadFilter();
+        patterFilter.type = 'highpass';
+        patterFilter.frequency.value = 1650;
+        patterGain = audioCtx.createGain();
+        patterGain.gain.value = 0.2;
+        patterSrc.connect(patterFilter);
+        patterFilter.connect(patterGain);
+        patterGain.connect(masterGain);
+        patterSrc.start();
+      }
+
+      function mixByDistance(ratio) {
+        if (!audioCtx || !isSoundOn) return;
+        const t = audioCtx.currentTime;
+        windGain.gain.setTargetAtTime(0.85 * (1 - ratio * 0.55) + 0.15, t, 0.15);
+        rumbleGain.gain.setTargetAtTime(0.3 + ratio * 0.65, t, 0.15);
+        patterGain.gain.setTargetAtTime(Math.max(0.02, (ratio - 0.35) * 1.1), t, 0.15);
+      }
+
+      function mixByPhase(phase) {
+        if (!audioCtx || !isSoundOn) return;
+        const t = audioCtx.currentTime;
+        if (phase === 1) {
+          windGain.gain.setTargetAtTime(0.95, t, 0.15);
+          rumbleGain.gain.setTargetAtTime(0.25, t, 0.15);
+          patterGain.gain.setTargetAtTime(0.03, t, 0.15);
+        } else if (phase === 2) {
+          windGain.gain.setTargetAtTime(0.45, t, 0.15);
+          rumbleGain.gain.setTargetAtTime(0.95, t, 0.15);
+          patterGain.gain.setTargetAtTime(0.25, t, 0.15);
+        } else {
+          windGain.gain.setTargetAtTime(0.3, t, 0.15);
+          rumbleGain.gain.setTargetAtTime(0.75, t, 0.15);
+          patterGain.gain.setTargetAtTime(0.9, t, 0.15);
+        }
+      }
+
+      const soundToggleBtn = root.querySelector('[data-clb-sound-toggle]');
+      const soundDot = root.querySelector('[data-clb-sound-dot]');
+      const soundLabel = root.querySelector('[data-clb-sound-label]');
+      const slider = root.querySelector('[data-clb-distance-slider]');
+
+      if (soundToggleBtn) {
+        soundToggleBtn.addEventListener('click', function () {
+          try {
+            initAudio();
+            if (!audioCtx) return;
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+            isSoundOn = !isSoundOn;
+            const t = audioCtx.currentTime;
+
+            if (isSoundOn) {
+              masterGain.gain.setTargetAtTime(0.85, t, 0.2);
+              soundDot.classList.add('is-active');
+              soundLabel.textContent = 'Silenciar sonido ambiental';
+              mixByDistance(Number(slider.value) / 100);
+            } else {
+              masterGain.gain.setTargetAtTime(0.0001, t, 0.15);
+              soundDot.classList.remove('is-active');
+              soundLabel.textContent = 'Activar sonido ambiental';
+            }
+          } catch (err) {
+            console.error('Error de audio:', err);
+          }
+        });
+      }
+
+      /* 2. SIMULADOR VISUAL EN CANVAS */
+      const canvas = root.querySelector('[data-clb-canvas]');
+      const stageKicker = root.querySelector('[data-clb-stage-kicker]');
+      const stageTitle = root.querySelector('[data-clb-stage-title]');
+      const distanceChip = root.querySelector('[data-clb-distance-chip]');
+
+      let ctx = null;
+      let width = 0;
+      let height = 0;
+      let drops = [];
+      let windTick = 0;
+
+      function resizeCanvas() {
+        if (!canvas || !canvas.parentElement) return;
+        ctx = canvas.getContext('2d');
+        if (!ctx) return;
+        const rect = canvas.parentElement.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = Math.max(240, rect.width);
+        height = Math.max(180, rect.height);
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        drops = Array.from({ length: 90 }, function () {
+          return {
+            x: Math.random(),
+            y: Math.random(),
+            speed: 0.008 + Math.random() * 0.012,
+            len: 10 + Math.random() * 14
+          };
+        });
+      }
+
+      function updateDistance(val) {
+        const ratio = val / 100;
+        const stateText = val < 35 ? 'En el horizonte' : val < 75 ? 'Acercándose' : 'Justo encima';
+        if (distanceChip) distanceChip.textContent = 'Distancia: ' + val + '% · ' + stateText;
+
+        if (stageKicker && stageTitle) {
+          if (val < 35) {
+            stageKicker.textContent = 'LEJOS EN EL HORIZONTE';
+            stageTitle.textContent = 'Visillo gris distante y primeras ráfagas frescas';
+          } else if (val < 75) {
+            stageKicker.textContent = 'AVANZANDO HACIA EL VALLE';
+            stageTitle.textContent = 'Murmullo creciente y oscurecimiento progresivo';
+          } else {
+            stageKicker.textContent = 'SOBRE EL OBSERVADOR';
+            stageTitle.textContent = 'Repiqueteo directo y aire fresco en movimiento';
+          }
+        }
+        mixByDistance(ratio);
+      }
+
+      if (slider) {
+        slider.addEventListener('input', function (e) {
+          updateDistance(Number(e.target.value));
+        });
+        updateDistance(Number(slider.value));
+      }
+
+      function renderLoop() {
+        if (ctx && width > 0 && height > 0 && slider) {
+          const ratio = Number(slider.value) / 100;
+          windTick += 0.03 + ratio * 0.04;
+
+          const skyGrad = ctx.createLinearGradient(0, 0, 0, height);
+          skyGrad.addColorStop(0, '#D4E4DC');
+          skyGrad.addColorStop(1, '#F7FAF8');
+          ctx.fillStyle = skyGrad;
+          ctx.fillRect(0, 0, width, height);
+
+          const horizonY = height * 0.68;
+          ctx.fillStyle = '#9BB8AA';
+          ctx.beginPath();
+          ctx.moveTo(0, horizonY);
+          ctx.quadraticCurveTo(width * 0.25, horizonY - height * 0.14, width * 0.52, horizonY - height * 0.03);
+          ctx.quadraticCurveTo(width * 0.8, horizonY - height * 0.16, width, horizonY - height * 0.05);
+          ctx.lineTo(width, height);
+          ctx.lineTo(0, height);
+          ctx.closePath();
+          ctx.fill();
+
+          const curtainWidth = width * (0.22 + ratio * 0.52);
+          const curtainCenterX = width * (0.72 - ratio * 0.22);
+          const curtainLeft = curtainCenterX - curtainWidth * 0.5;
+          const cloudBottomY = height * 0.24;
+
+          const curtainGrad = ctx.createLinearGradient(0, cloudBottomY, 0, horizonY + 12);
+          curtainGrad.addColorStop(0, 'rgba(72, 86, 80, ' + (0.22 + ratio * 0.26) + ')');
+          curtainGrad.addColorStop(1, 'rgba(120, 140, 132, ' + (0.08 + ratio * 0.16) + ')');
+          ctx.fillStyle = curtainGrad;
+          ctx.beginPath();
+          ctx.moveTo(curtainLeft + 18, cloudBottomY);
+          ctx.lineTo(curtainLeft + curtainWidth + 18, cloudBottomY);
+          ctx.lineTo(curtainLeft + curtainWidth - 14, horizonY + 14);
+          ctx.lineTo(curtainLeft - 14, horizonY + 14);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.strokeStyle = 'rgba(24, 34, 29, ' + (0.18 + ratio * 0.32) + ')';
+          ctx.lineWidth = 1.4;
+          for (let i = 0; i < drops.length; i++) {
+            const d = drops[i];
+            d.y += d.speed * (0.8 + ratio * 0.8);
+            if (d.y > 1) {
+              d.y = 0;
+              d.x = Math.random();
+            }
+            const gx = curtainLeft + d.x * curtainWidth;
+            const gy = cloudBottomY + d.y * (horizonY - cloudBottomY + 10);
+            ctx.beginPath();
+            ctx.moveTo(gx, gy);
+            ctx.lineTo(gx - 3.5, gy + d.len * (0.7 + ratio * 0.5));
+            ctx.stroke();
+          }
+
+          ctx.fillStyle = '#2C3E35';
+          ctx.beginPath();
+          ctx.arc(curtainCenterX - curtainWidth * 0.28, cloudBottomY - 6, height * 0.085, 0, Math.PI * 2);
+          ctx.arc(curtainCenterX, cloudBottomY - 14, height * 0.115, 0, Math.PI * 2);
+          ctx.arc(curtainCenterX + curtainWidth * 0.28, cloudBottomY - 5, height * 0.09, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = '#1B8754';
+          ctx.beginPath();
+          ctx.moveTo(0, horizonY + 8);
+          ctx.quadraticCurveTo(width * 0.35, horizonY - 8, width * 0.68, horizonY + 10);
+          ctx.quadraticCurveTo(width * 0.88, horizonY + 18, width, horizonY + 4);
+          ctx.lineTo(width, height);
+          ctx.lineTo(0, height);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.strokeStyle = 'rgba(255, 255, 255, 0.45)';
+          ctx.lineWidth = 1.6;
+          for (let g = 0; g < 3; g++) {
+            const gustX = ((windTick * 55 + g * 190) % (width + 120)) - 60;
+            const gustY = horizonY + 24 + g * 14;
+            ctx.beginPath();
+            ctx.moveTo(gustX, gustY);
+            ctx.quadraticCurveTo(gustX + 26, gustY - 5, gustX + 52, gustY);
+            ctx.stroke();
+          }
+        }
+        requestAnimationFrame(renderLoop);
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+      renderLoop();
+
+      /* 3. SELECTOR DE LAS 3 FASES */
+      const phaseBtns = root.querySelectorAll('[data-clb-phase]');
+      const phaseTag = root.querySelector('[data-clb-phase-tag]');
+      const phaseCue = root.querySelector('[data-clb-phase-cue]');
+      const phaseDesc = root.querySelector('[data-clb-phase-desc]');
+
+      const phaseData = {
+        1: {
+          tag: 'FASE 1 · FRENTE DE RÁFAGA',
+          cue: 'Primer aviso del viento',
+          desc: 'Llega una ráfaga de aire más fresco que agita las copas de los árboles y mueve los matorrales antes de que caiga la primera gota: es el frente de ráfaga que anuncia el cambio de tiempo.'
+        },
+        2: {
+          tag: 'FASE 2 · MURMULLO LEJANO',
+          cue: 'Zumbido creciente',
+          desc: 'A continuación se escucha un murmullo lejano —parecido a un zumbido sordo o a un río caudaloso— producido por la lluvia que ya cae sobre el follaje y los cerros cercanos.'
+        },
+        3: {
+          tag: 'FASE 3 · REPIQUETE0',
+          cue: 'Llegada directa del agua',
+          desc: 'Cuando la cortina alcanza el lugar, el murmullo se convierte en un repiqueteo claro y cercano de las gotas golpeando techos, hojas y tierra.'
+        }
+      };
+
+      phaseBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const p = Number(btn.getAttribute('data-clb-phase'));
+          phaseBtns.forEach(function (item) {
+            item.classList.toggle('is-active', Number(item.getAttribute('data-clb-phase')) === p);
+          });
+          const info = phaseData[p];
+          if (info && phaseTag && phaseCue && phaseDesc) {
+            phaseTag.textContent = info.tag;
+            phaseCue.textContent = info.cue;
+            phaseDesc.textContent = info.desc;
+          }
+          mixByPhase(p);
+        });
+      });
+
+      /* 4. LABORATORIO COMPARATIVO VIRGA VS LLUVIA AL SUELO */
+      const modeBtns = root.querySelectorAll('[data-clb-mode]');
+      const dryLayer = root.querySelector('[data-clb-dry-layer]');
+      const dryLabel = root.querySelector('[data-clb-dry-label]');
+      const groundPath = root.querySelector('[data-clb-ground]');
+      const groundLabel = root.querySelector('[data-clb-ground-label]');
+      const dropsSvg = root.querySelectorAll('[data-clb-drop]');
+      const labBadge = root.querySelector('[data-clb-lab-badge]');
+      const labTitle = root.querySelector('[data-clb-lab-title]');
+      const labDesc = root.querySelector('[data-clb-lab-desc]');
+
+      modeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const mode = btn.getAttribute('data-clb-mode');
+          modeBtns.forEach(function (b) {
+            b.classList.toggle('is-active', b.getAttribute('data-clb-mode') === mode);
+          });
+
+          if (mode === 'virga') {
+            if (dryLayer) dryLayer.setAttribute('opacity', '0.92');
+            if (dryLabel) dryLabel.setAttribute('opacity', '1');
+            if (groundPath) groundPath.setAttribute('fill', '#9C7A54');
+            if (groundLabel) groundLabel.textContent = 'Suelo seco: las gotas se evaporaron en el aire antes de caer';
+            dropsSvg.forEach(function (d) {
+              d.classList.remove('clb-drop-normal');
+              d.classList.add('clb-drop-virga');
+            });
+            if (labBadge) labBadge.textContent = 'Fenómeno de virga';
+            if (labTitle) labTitle.textContent = 'El velo gris se evapora en el aire';
+            if (labDesc) labDesc.textContent = 'La virga ocurre cuando la lluvia cae hacia una capa de aire seco y se evapora antes de tocar el suelo. A lo lejos se ve el visillo gris, pero la superficie debajo permanece seca.';
+          } else {
+            if (dryLayer) dryLayer.setAttribute('opacity', '0');
+            if (dryLabel) dryLabel.setAttribute('opacity', '0');
+            if (groundPath) groundPath.setAttribute('fill', '#1B8754');
+            if (groundLabel) groundLabel.textContent = 'Precipitación completa: moja el suelo y despierta el petricor';
+            dropsSvg.forEach(function (d) {
+              d.classList.remove('clb-drop-virga');
+              d.classList.add('clb-drop-normal');
+            });
+            if (labBadge) labBadge.textContent = 'Cortina de lluvia efectiva';
+            if (labTitle) labTitle.textContent = 'La lluvia alcanza la tierra';
+            if (labDesc) labDesc.textContent = 'La columna de gotas atraviesa la atmósfera sin evaporarse por completo, oscurece el sector del paisaje y llega al suelo de La Crespa refrescando el aire y liberando el aroma del petricor.';
+          }
+        });
+      });
+    })();
+  </script>
+</div>
