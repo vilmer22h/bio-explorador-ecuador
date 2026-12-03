@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flores que embellecen los hogares — La Crespa</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display, Lora & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            serif: ['Lora', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            forest: '#1b4332',
+            sage: '#40916c',
+            terracotta: '#b56576',
+            ochre: '#c58940',
+            ink: '#1f2933',
+            muted: '#52606d',
+            hairline: '#e8ecea'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html, body {
+      background-color: #ffffff !important;
+      color: #1f2933;
+      overflow-x: hidden;
+    }
+
+    /* Ocultar barra de desplazamiento en filtros horizontales manteniendo el deslizamiento táctil */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Estilo elegante para la imagen cuando src="" está vacío o cuando ya tiene ruta */
+    .featured-photo[src=""],
+    .featured-photo:not([src]) {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-white font-sans antialiased selection:bg-forest selection:text-white">
+
+  <!-- Contenedor editorial fluido sobre fondo blanco puro (sin <header> ni <footer>) -->
+  <main class="max-w-3xl mx-auto px-5 sm:px-8 py-10 sm:py-16">
+    <article class="space-y-14 sm:space-y-16">
+
+      <!-- APERTURA DEL ARTÍCULO -->
+      <section class="space-y-6 pb-10 border-b border-hairline">
+
+
+        <h1 class="font-display text-3xl sm:text-5xl font-bold text-forest tracking-tight leading-[1.14]">
+          Flores que embellecen los hogares
+        </h1>
+
+        <div class="space-y-5 text-base sm:text-[1.07rem] leading-[1.85] text-ink pt-2">
+          <p class="first-letter:font-display first-letter:text-5xl first-letter:font-bold first-letter:text-forest first-letter:float-left first-letter:mr-3 first-letter:leading-[0.88] first-letter:mt-1">
+            A las personas nos encantan <b>las flores</b> porque nuestro cerebro las interpreta instintivamente como un símbolo de belleza, supervivencia, abundancia y agua. Además, su geometría perfecta y sus colores estimulan zonas cerebrales que reducen el estrés y generan bienestar. Todo esto se complementa con su profundo valor simbólico, convirtiéndolas en un <b>lenguaje universal</b> para expresar emociones y fortalecer nuestros vínculos sociales.
+          </p>
+          <p>
+            En términos generales, las mujeres suelen mostrar un <b>mayor interés</b> por las flores (y recibirlas) que los hombres. Sin embargo, esto se debe más a factores socioculturales y de expectativa de género que a una diferencia biológica en el cerebro. Sin duda, las flores generan un <b>impacto visual</b> maravilloso.
+          </p>
+        </div>
+      </section>
+
+      <!-- SECCIÓN: LAS FLORES EN LA VIDA DIARIA DE LA CRESPA -->
+      <section class="space-y-8 pb-10 border-b border-hairline">
+        <div class="space-y-2">
+          <span class="text-xs uppercase tracking-[0.18em] font-semibold text-sage block">
+            Identidad crespeña
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest leading-snug">
+            Las flores en la vida diaria de La Crespa
+          </h2>
+        </div>
+
+        <div class="space-y-6 text-base sm:text-[1.06rem] leading-[1.85] text-ink">
+          <p>
+            Es común ver en las <b>casas</b> de la comuna una o más flores en macetas, en el patio o en los árboles; de hecho, hay viviendas que se destacan por su <b>colorido</b>. En las calles, es habitual escuchar a las mujeres hablar de sus jardines con frases que demuestran su gusto por las flores:
+          </p>
+
+          <!-- Citas editoriales abiertas (sin recuadros) -->
+          <blockquote class="pl-5 sm:pl-7 border-l-2 border-terracotta py-1 my-6 space-y-2.5">
+            <p class="font-serif italic text-lg sm:text-xl text-forest">
+              “¿Dónde la conseguiste?”
+            </p>
+            <p class="font-serif italic text-lg sm:text-xl text-forest">
+              “Esa variedad no la tengo”
+            </p>
+            <p class="font-serif italic text-lg sm:text-xl text-forest">
+              “Regáleme un hijito”
+            </p>
+          </blockquote>
+
+          <p>
+            Para muchas mujeres del campo, cuidar y mantener flores forma parte natural de su vida cotidiana y del espacio del hogar.
+          </p>
+        </div>
+
+        <!-- ESPACIO PARA LA FOTOGRAFÍA (src="" vacío listo para rellenar) -->
+        <figure class="pt-3 space-y-3">
+          <div id="photoWrapper" class="w-full rounded-2xl overflow-hidden">
+            <!-- Pega la ruta o URL de la fotografía de la crespeña dentro de src="" -->
+            <img
+              id="featuredPhoto"
+              src="https://vilmer22h.github.io/bio-explorador-ecuador/Blog/image1789255706.png"
+              alt="Una crespeña mostrando su jazmín de la noche (Brunfelsia sp.)"
+              class="object-center rounded-2xl"
+              style="max-width: 300px; width: 100%; height: auto; display: block; margin: 0 auto;"
+            >
+
+            <!-- Guía visual discreta mientras src="" esté vacío -->
+            <div id="emptyPhotoPlaceholder" class="w-full py-12 px-6 rounded-2xl border border-dashed border-sage/40 flex flex-col items-center justify-center text-center space-y-2">
+              <i class="fa-regular fa-image text-sage/70 text-2xl"></i>
+              <p class="font-serif text-sm sm:text-base text-forest font-medium">
+                Espacio reservado para la fotografía de la crespeña
+              </p>
+              <p class="text-xs text-muted max-w-md">
+                Agrega la ruta de tu archivo dentro de <code class="text-forest font-semibold">src=""</code> en la etiqueta <code class="text-forest font-semibold">&lt;img class="featured-photo"&gt;</code>.
+              </p>
+            </div>
+          </div>
+
+          <figcaption class="text-xs sm:text-sm text-muted italic leading-relaxed px-1">
+            Una crespeña mostrando su jazmín de la noche <b>Brunfelsia sp.</b>. Al fondo, la neblina típica de La Crespa.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- SECCIÓN: DIVERSIDAD BOTÁNICA DE LOS JARDINES CRESPENSES -->
+      <section class="space-y-9 pb-10 border-b border-hairline">
+        <div class="space-y-3">
+          <span class="text-xs uppercase tracking-[0.18em] font-semibold text-sage block">
+            Catálogo de flores local
+          </span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-forest leading-snug">
+            Diversidad botánica de los jardines crespeños
+          </h2>
+          <p class="text-base sm:text-[1.06rem] leading-[1.85] text-ink pt-1">
+            La variedad ornamental presente en las viviendas de la zona es sumamente amplia. A continuación, se agrupan algunas de las especies más representativas observadas en los espacios domésticos:
+          </p>
+        </div>
+
+        <!-- Controles interactivos ligeros sobre fondo blanco -->
+        <div class="space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <!-- Buscador instantáneo -->
+            <div class="relative flex-1 max-w-sm">
+              <i class="fa-solid fa-magnifying-glass absolute left-0 top-1/2 -translate-y-1/2 text-sage text-xs"></i>
+              <input
+                type="text"
+                id="speciesSearch"
+                placeholder="Buscar por nombre común o científico..."
+                aria-label="Buscar especies por nombre común o científico"
+                class="w-full pl-6 pr-7 py-2 bg-white border-b border-gray-300 text-sm text-ink placeholder-gray-400 focus:outline-none focus:border-forest transition-colors"
+              >
+              <button
+                type="button"
+                id="clearSearchBtn"
+                title="Limpiar búsqueda"
+                class="hidden absolute right-0 top-1/2 -translate-y-1/2 text-gray-400 hover:text-forest p-1"
+              >
+                <i class="fa-solid fa-xmark text-xs"></i>
+              </button>
+            </div>
+
+            <!-- Contador dinámico -->
+            <p class="text-xs sm:text-sm text-muted">
+              Mostrando <strong id="speciesCount" class="font-semibold text-forest">68</strong> especies registradas
+            </p>
+          </div>
+
+          <!-- Píldoras de filtro por grupo botánico -->
+          <div id="categoryTabs" class="overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Filtrar por categoría botánica">
+            <button type="button" data-category="all" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-forest text-white">
+              Todas (68)
+            </button>
+            <button type="button" data-category="arbustos" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-muted border border-hairline hover:border-sage hover:text-forest">
+              01 · Arbustos y trepadoras (13)
+            </button>
+            <button type="button" data-category="herbaceas" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-muted border border-hairline hover:border-sage hover:text-forest">
+              02 · Herbáceas (24)
+            </button>
+            <button type="button" data-category="follajes" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-muted border border-hairline hover:border-sage hover:text-forest">
+              03 · Follajes y suculentas (15)
+            </button>
+            <button type="button" data-category="bulbosas" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-muted border border-hairline hover:border-sage hover:text-forest">
+              04 · Bulbosas y rizomatosas (7)
+            </button>
+            <button type="button" data-category="orquidiario" class="tab-btn shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors bg-white text-muted border border-hairline hover:border-sage hover:text-forest">
+              05 · Micro-orquidiario (9)
+            </button>
+          </div>
+        </div>
+
+        <!-- Catálogo botánico estructurado (abierto, aireado y sin recuadros) -->
+        <div id="botanicalCatalog" class="space-y-14 pt-2"></div>
+
+        <!-- Mensaje si no hay coincidencias -->
+        <div id="emptyState" class="hidden py-10 text-center space-y-3">
+          <p class="font-display text-xl text-forest">No se encontraron especies con ese criterio.</p>
+          <p class="text-sm text-muted">
+            Intenta buscar otro nombre común o género científico, o restablece la vista completa.
+          </p>
+          <button type="button" id="resetFiltersBtn" class="inline-flex items-center gap-1.5 text-xs font-semibold text-terracotta hover:text-forest underline underline-offset-4 pt-1">
+            Mostrar las 68 especies
+          </button>
+        </div>
+      </section>
+
+      <!-- CIERRE EDITORIAL DEL ARTÍCULO (Sin <footer>) -->
+      <section class="pt-2 space-y-6">
+        <div class="flex items-center gap-2.5 text-terracotta">
+          <span class="w-8 h-[1px] bg-terracotta"></span>
+          <i class="fa-solid fa-seedling text-xs"></i>
+        </div>
+
+        <p class="font-serif text-lg sm:text-[1.22rem] leading-[1.85] text-forest">
+          Cuidar un jardín es un arte cotidiano que transforma el paisaje. <b>¿Tienes flores en tu patio o en tus árboles?</b> Excelente. Sigamos cultivándolas y buscando nuevas variedades. Mientras más diversidad haya en nuestras macetas, más hermoso y lleno de vida se verá nuestro sector.
+        </p>
+
+      </section>
+
+    </article>
+  </main>
+
+  <script>
+    // Datos completos de los 5 grupos botánicos del artículo
+    const BOTANICAL_GROUPS = [
+      {
+        index: '01',
+        id: 'arbustos',
+        tag: 'Arbusto / Trepadora',
+        accentClass: 'border-terracotta',
+        badgeTextClass: 'text-terracotta',
+        title: 'Flores de corte, arbustos y trepadoras',
+        subtitle: 'Aportan colorido continuo y volumen a los patios y cercas:',
+        species: [
+          { common: 'Estrella de mar', scientific: 'Cosmos caudatus' },
+          { common: 'Cola de zorra amarilla', scientific: 'Justicia aurea' },
+          { common: 'Floripondio blanco', scientific: 'Brugmansia suaveolens' },
+          { common: 'Jazmín de la noche', scientific: 'Brunfelsia sp.' },
+          { common: 'Avecilla', scientific: 'Heliconia psittacorum' },
+          { common: 'Bugambilias', scientific: 'Bougainvillea sp.' },
+          { common: 'Camarón amarillo', scientific: 'Pachystachys lutea' },
+          { common: 'Hibiscos', scientific: 'Hibiscus x rosa-sinensis' },
+          { common: 'Pavoncillo rojo', scientific: 'Megaskepasma erythrochlamys' },
+          { common: 'Copa de oro', scientific: 'Allamanda cathartica' },
+          { common: 'Volcán', scientific: 'Clerodendrum paniculatum' },
+          { common: 'Gota de sangre', scientific: 'Clerodendrum thomsoniae' },
+          { common: 'Quinciañera', scientific: 'Mussaendra philippica' }
+        ]
+      },
+      {
+        index: '02',
+        id: 'herbaceas',
+        tag: 'Herbácea',
+        accentClass: 'border-sage',
+        badgeTextClass: 'text-sage',
+        title: 'Herbáceas y plantas de flor baja',
+        subtitle: 'Utilizadas para bordear caminos, macetas o como coberturas bajas:',
+        species: [
+          { common: 'Falsa iris', scientific: 'Trimezia candida' },
+          { common: 'Borraja asiática', scientific: 'Abelmoschus moschatus' },
+          { common: 'Tés negros', scientific: 'Ruellia sp.' },
+          { common: 'Corona de rey', scientific: 'Justicia carnea' },
+          { common: 'Santa Lucía', scientific: 'Ageratum conyzoides' },
+          { common: 'Verdolaga con flor', scientific: 'Portulaca umbraticola' },
+          { common: 'Volantines', scientific: 'Cleome sp.' },
+          { common: 'Siempreviva', scientific: 'Centratherum punctatum' },
+          { common: 'Plumas de flamenco', scientific: 'Celosia spicata' },
+          { common: 'Belén africana', scientific: 'Impatiens walleriana' },
+          { common: 'Alegría guineana', scientific: 'Impatiens hawkeri' },
+          { common: 'Balsamina asiática', scientific: 'Impatiens balsamina' },
+          { common: 'Brillalasonce', scientific: 'Turnera subulata' },
+          { common: 'Gorrito rojo', scientific: 'Kohleria spicata' },
+          { common: 'Flor africana de terciopelo', scientific: 'Celosia argentea' },
+          { common: 'Flor de perro', scientific: 'Torenia fournieri' },
+          { common: 'Amor de un día', scientific: 'Portulaca grandiflora' },
+          { common: 'Anturio', scientific: 'Anthurium andraeanum' },
+          { common: 'Margarita de las dunas', scientific: 'Felicia sp.' },
+          { common: 'Clavel', scientific: 'Dianthus barbatus' },
+          { common: 'Geranios', scientific: 'Pelargonium sp.' },
+          { common: 'Rosa de muerto', scientific: 'Tagetes sp.' },
+          { common: 'Jabonera de Madagascar', scientific: 'Catharanthus roseus' },
+          { common: 'Begonias', scientific: 'Begonia sp.' }
+        ]
+      },
+      {
+        index: '03',
+        id: 'follajes',
+        tag: 'Follaje / Suculenta',
+        accentClass: 'border-forest',
+        badgeTextClass: 'text-forest',
+        title: 'Follajes ornamentales y plantas suculentas',
+        subtitle: 'Especies valoradas por sus formas, texturas y la vivacidad de sus hojas:',
+        species: [
+          { common: 'Banderilla sudamericana', scientific: 'Caladium bicolor' },
+          { common: 'Orejas de elefante', scientific: 'Caladium sp.' },
+          { common: 'Papiros', scientific: 'Cyperus sp.' },
+          { common: 'Madre de miles', scientific: 'Kalanchoe laetivirens' },
+          { common: 'Oreja de ratón', scientific: 'Kalanchoe blossfectiana' },
+          { common: 'Oreja de burro', scientific: 'Kalanchoe gastonis-bonnieri' },
+          { common: 'Manto asiático', scientific: 'Coleus scutellarioides' },
+          { common: 'Café con leche', scientific: 'Graptophyllum pictum' },
+          { common: 'Crotón asiático de jardín', scientific: 'Codiaeum variegatum' },
+          { common: 'Violeta flama', scientific: 'Episcia cupreata' },
+          { common: 'Siempreviva potosina', scientific: 'Sedum potosinum' },
+          { common: 'Hoja de cobre', scientific: 'Chrysothemis pulchella' },
+          { common: 'Banderilla asiática', scientific: 'Cordyline fruticosa' },
+          { common: 'Planta de jade', scientific: 'Peperomia obtusifolia' },
+          { common: 'Planta del dinero', scientific: 'Plectranthus sp.' }
+        ]
+      },
+      {
+        index: '04',
+        id: 'bulbosas',
+        tag: 'Bulbosa / Rizomatosa',
+        accentClass: 'border-ochre',
+        badgeTextClass: 'text-ochre',
+        title: 'Especies bulbosas y rizomatosas',
+        subtitle: 'Destacan por sus floraciones periódicas y vistosas:',
+        species: [
+          { common: 'Azucena roja', scientific: 'Hippeastrum puniceum' },
+          { common: 'Lirio sudamericano', scientific: 'Hippeastrum sp.' },
+          { common: 'Hawaiana', scientific: 'Alpinia purpurata' },
+          { common: 'Rosas', scientific: 'Rosa sp.' },
+          { common: 'Dalia', scientific: 'Dahlia pinnata' },
+          { common: 'Platanillo', scientific: 'Canna x hybrida' },
+          { common: 'Estropajo', scientific: 'Luffa aegyptiaca' }
+        ]
+      },
+      {
+        index: '05',
+        id: 'orquidiario',
+        tag: 'Orquídea / Epífita',
+        accentClass: 'border-sage',
+        badgeTextClass: 'text-sage',
+        title: 'Joyas del dosel: El micro-orquidiario',
+        subtitle: 'Aprovechando la alta humedad y la neblina persistente del sector, es habitual encontrar pequeños orquidiarios personales montados sobre troncos o soportes artesanales, donde proliferan especies nativas e introducidas como:',
+        species: [
+          { common: '', scientific: 'Epidendrum baumannianum' },
+          { common: '', scientific: 'Epidendrum littorale' },
+          { common: '', scientific: 'Cytochiloides riopalenqueana' },
+          { common: '', scientific: 'Ornithocephalus bicornis' },
+          { common: '', scientific: 'Erycina pusilla' },
+          { common: '', scientific: 'Calanthe sp.' },
+          { common: '', scientific: 'Psychopsis sp.' },
+          { common: 'Suelda con suelda', scientific: 'Catasetum pileatum' },
+          { common: '', scientific: 'Oncidium sp.' }
+        ]
+      }
+    ];
+
+    // Formateo botánico: cursiva para género/epíteto y redonda para sp. y ×
+    function formatScientificName(sci) {
+      return sci
+        .replace(/\bsp\./g, '<span class="not-italic font-normal text-muted">sp.</span>')
+        .replace(/\bx\b/g, '<span class="not-italic font-normal text-muted">×</span>');
+    }
+
+    function normalizeText(str) {
+      return str
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+    }
+
+    let activeCategory = 'all';
+    let searchQuery = '';
+
+    const catalogEl = document.getElementById('botanicalCatalog');
+    const emptyStateEl = document.getElementById('emptyState');
+    const speciesCountEl = document.getElementById('speciesCount');
+    const searchInput = document.getElementById('speciesSearch');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+    const tabButtons = document.querySelectorAll('.tab-btn');
+
+    function renderCatalog() {
+      const normalizedQuery = normalizeText(searchQuery.trim());
+      let totalVisible = 0;
+      let html = '';
+
+      BOTANICAL_GROUPS.forEach((group) => {
+        if (activeCategory !== 'all' && activeCategory !== group.id) {
+          return;
+        }
+
+        const filteredSpecies = group.species.filter((item) => {
+          if (!normalizedQuery) return true;
+          const commonMatch = normalizeText(item.common).includes(normalizedQuery);
+          const sciMatch = normalizeText(item.scientific).includes(normalizedQuery);
+          return commonMatch || sciMatch;
+        });
+
+        if (filteredSpecies.length === 0) return;
+
+        totalVisible += filteredSpecies.length;
+
+        const itemsHtml = filteredSpecies.map((item, idx) => {
+          const itemNumber = String(idx + 1).padStart(2, '0');
+          const hasCommon = item.common && item.common.trim().length > 0;
+
+          return `
+            <li class="py-3.5 border-b border-hairline flex items-baseline justify-between gap-4 group transition-colors hover:border-sage/50">
+              <div class="flex items-baseline gap-3.5 min-w-0">
+                <span class="font-mono text-[11px] text-muted/70 group-hover:text-forest transition-colors shrink-0">
+                  ${itemNumber}
+                </span>
+                <div class="min-w-0 leading-snug">
+                  ${
+                    hasCommon
+                      ? `<span class="font-medium text-ink group-hover:text-forest transition-colors block sm:inline">${item.common}</span>
+                         <span class="font-serif italic text-sage text-sm sm:ml-2 block sm:inline">${formatScientificName(item.scientific)}</span>`
+                      : `<span class="font-serif italic font-medium text-forest text-[0.98rem]">${formatScientificName(item.scientific)}</span>`
+                  }
+                </div>
+              </div>
+              <span class="text-[10px] uppercase tracking-wider font-semibold ${group.badgeTextClass} opacity-75 group-hover:opacity-100 shrink-0 transition-opacity">
+                ${group.tag}
+              </span>
+            </li>
+          `;
+        }).join('');
+
+        html += `
+          <div class="space-y-5">
+            <!-- Encabezado editorial de sección con índice numérico y acento de color -->
+            <div class="pl-4 border-l-2 ${group.accentClass} space-y-1.5">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div class="flex items-baseline gap-2.5">
+                  <span class="font-mono text-xs font-semibold tracking-widest ${group.badgeTextClass}">
+                    ${group.index}
+                  </span>
+                  <h3 class="font-display text-xl sm:text-2xl font-bold text-forest">
+                    ${group.title}
+                  </h3>
+                </div>
+                <span class="text-xs font-medium text-muted">
+                  ${filteredSpecies.length} ${filteredSpecies.length === 1 ? 'especie' : 'especies'}
+                </span>
+              </div>
+              <p class="text-sm sm:text-[0.96rem] text-muted leading-relaxed">
+                ${group.subtitle}
+              </p>
+            </div>
+
+            <!-- Filas limpias de dos columnas en escritorio (sin rectángulos ni cajas) -->
+            <ul class="grid grid-cols-1 md:grid-cols-2 gap-x-10">
+              ${itemsHtml}
+            </ul>
+          </div>
+        `;
+      });
+
+      speciesCountEl.textContent = totalVisible;
+
+      if (totalVisible === 0) {
+        catalogEl.innerHTML = '';
+        emptyStateEl.classList.remove('hidden');
+      } else {
+        emptyStateEl.classList.add('hidden');
+        catalogEl.innerHTML = html;
+      }
+    }
+
+    // Eventos de pestañas de filtro
+    tabButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCategory = btn.dataset.category;
+
+        tabButtons.forEach((b) => {
+          b.classList.remove('bg-forest', 'text-white');
+          b.classList.add('bg-white', 'text-muted', 'border', 'border-hairline');
+        });
+
+        btn.classList.remove('bg-white', 'text-muted', 'border', 'border-hairline');
+        btn.classList.add('bg-forest', 'text-white');
+
+        renderCatalog();
+      });
+    });
+
+    // Eventos del buscador
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      clearSearchBtn.classList.toggle('hidden', searchQuery.trim().length === 0);
+      renderCatalog();
+    });
+
+    clearSearchBtn.addEventListener('click', () => {
+      searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      searchInput.focus();
+      renderCatalog();
+    });
+
+    resetFiltersBtn.addEventListener('click', () => {
+      searchQuery = '';
+      searchInput.value = '';
+      clearSearchBtn.classList.add('hidden');
+      activeCategory = 'all';
+      tabButtons.forEach((b) => {
+        if (b.dataset.category === 'all') {
+          b.classList.remove('bg-white', 'text-muted', 'border', 'border-hairline');
+          b.classList.add('bg-forest', 'text-white');
+        } else {
+          b.classList.remove('bg-forest', 'text-white');
+          b.classList.add('bg-white', 'text-muted', 'border', 'border-hairline');
+        }
+      });
+      renderCatalog();
+    });
+
+    // Ocultar automáticamente el marcador guía cuando rellenes src="" en el HTML
+    const featuredPhoto = document.getElementById('featuredPhoto');
+    const emptyPhotoPlaceholder = document.getElementById('emptyPhotoPlaceholder');
+
+    function syncPhotoState() {
+      const srcVal = featuredPhoto.getAttribute('src');
+      if (srcVal && srcVal.trim() !== '') {
+        emptyPhotoPlaceholder.classList.add('hidden');
+      } else {
+        emptyPhotoPlaceholder.classList.remove('hidden');
+      }
+    }
+
+    featuredPhoto.addEventListener('load', syncPhotoState);
+    featuredPhoto.addEventListener('error', () => {
+      featuredPhoto.style.display = 'none';
+      emptyPhotoPlaceholder.classList.remove('hidden');
+    });
+
+    // Inicialización
+    syncPhotoState();
+    renderCatalog();
+  </script>
+</body>
+</html>
