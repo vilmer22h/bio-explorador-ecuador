@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>En busca del "peligroso camaleón" — La Crespa, la vida de sus alrededores</title>
+  <!-- Carga de Tailwind CSS y tipografías editoriales -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            bosque: {
+              950: '#0f1c15',
+              900: '#16291f',
+              800: '#1f3b2c',
+              700: '#2a4f3b',
+            },
+            musgo: {
+              600: '#4a6b49',
+              500: '#62855b',
+              100: '#e8efe6',
+            },
+            ambar: {
+              600: '#b4691e',
+              500: '#cf7d26',
+              100: '#faefe2',
+              50: '#fdf8f2',
+            },
+            pergamino: {
+              50: '#fbf9f5',
+              100: '#f4efe6',
+              200: '#e6decb',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    /* Estilos base y textura sutil de cuaderno naturalista */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #fbf9f5;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(74, 107, 73, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 88% 24%, rgba(180, 105, 30, 0.06) 0%, transparent 42%),
+        radial-gradient(circle at 50% 95%, rgba(31, 59, 44, 0.05) 0%, transparent 50%);
+      color: #18221c;
+      overflow-x: hidden;
+    }
+
+    /* Letra capital sutil en el primer párrafo del relato */
+    .lead-dropcap::first-letter {
+      font-family: 'Fraunces', Georgia, serif;
+      float: left;
+      font-size: 3.35rem;
+      line-height: 0.92;
+      padding-top: 0.2rem;
+      padding-right: 0.65rem;
+      padding-bottom: 0.08rem;
+      font-weight: 700;
+      color: #1f3b2c;
+    }
+
+    /* Enlaces limpios con subrayado naturalista */
+    .ref-link {
+      color: #1f3b2c;
+      text-decoration: underline;
+      text-decoration-color: rgba(180, 105, 30, 0.55);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.5px;
+      word-break: break-word;
+      transition: color 180ms ease, text-decoration-color 180ms ease;
+    }
+
+    .ref-link:hover {
+      color: #b4691e;
+      text-decoration-color: #b4691e;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-ambar-100 selection:text-bosque-950">
+  <!-- Contenedor principal centrado sin encabezado superior ni pie de página -->
+  <main class="mx-auto w-full max-w-4xl px-4 py-8 sm:px-6 sm:py-12 lg:py-14">
+    <article
+      class="rounded-3xl border border-pergamino-200 bg-white/90 p-5 shadow-[0_14px_45px_-20px_rgba(22,41,31,0.16)] backdrop-blur-xs sm:p-9 lg:p-12"
+      aria-labelledby="titulo-articulo"
+    >
+      <!-- Etiqueta de bitácora y metadatos del blog -->
+      <div class="mb-6 flex flex-col gap-3 border-b border-pergamino-200 pb-6">
+        <p class="text-sm font-medium text-bosque-800">
+          Por <span class="font-semibold text-bosque-950">Vilmer Herrera</span>
+        </p>
+      </div>
+
+      <!-- Título principal del artículo -->
+      <header class="mb-8">
+        <h1
+          id="titulo-articulo"
+          class="font-serif text-3xl font-bold leading-tight tracking-tight text-bosque-950 sm:text-4xl lg:text-[2.65rem]"
+        >
+          En busca del "peligroso camaleón"
+        </h1>
+        <div class="mt-4 h-1 w-20 rounded-full bg-gradient-to-r from-bosque-700 via-musgo-500 to-ambar-500"></div>
+      </header>
+
+      <!-- Cuerpo íntegro del artículo -->
+      <div class="space-y-6 text-base leading-[1.85] text-bosque-950/90 sm:text-[1.0625rem] sm:leading-[1.9]">
+        <p class="lead-dropcap">
+          En la zona hay una creencia común acerca de un reptil al que se le atribuyen características <b>peligrosas</b> para las personas. Se le conoce como <b>"camaleón"</b> y se dice que es un cruce entre una lagartija y una víbora equis. Hace un sonido característico como un pato dos veces y generalmente está escondido en la parte alta de la casa cuando ingresa a ella. Se cree que su simple contacto con la piel humana puede pudrir la carne, causar lepra o provocar una intoxicación mortal. Al momento de ver este animal, el instinto es <b>matarlo inmediatamente</b>. La gente le teme, lo evita y lo mata.
+        </p>
+
+        <!-- Bloque destacado de la creencia popular -->
+        <aside class="my-7 rounded-2xl border border-ambar-500/25 bg-ambar-50/75 p-5 sm:p-6">
+          <div class="mb-2 flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ambar-600">
+            <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z" />
+            </svg>
+            Relato de la creencia local
+          </div>
+          <p class="font-serif text-base italic leading-relaxed text-bosque-900 sm:text-lg">
+            "Se dice que es un cruce entre una lagartija y una víbora equis. Hace un sonido característico como un pato dos veces y generalmente está escondido en la parte alta de la casa cuando ingresa a ella."
+          </p>
+        </aside>
+
+        <p>
+          Averiguando un poco más para poder identificar la especie, pregunté a mi familia sobre su aspecto, ya que yo no lo conocía. Algunos de los datos fueron su <b>cola corta y robusta</b>, una estructura cuadrada y una forma semejante a la de una <b>serpiente</b>, además de su tonalidad grisácea. Otro detalle es que se pega muy fuerte al machete.
+        </p>
+
+        <p>
+          Posteriormente, busqué registros fotográficos en <b>Bioweb Ecuador</b> sobre saurios que coincidieran con el espécimen. En un principio pensé que era <i>Diploglossus monotropis</i>, pero fue descartado por quienes ya lo conocían. Al principio busqué en algunas familias como Alopoglossidae, Gymnophthalmidae y unas subfamilias de Iguanidae, pero no tuve éxito. Luego consulté en la web y los datos que arrojaron apuntaron a que era un miembro del infraorden <b>Gekkota</b>. Hasta que lo encontré.
+        </p>
+
+        <!-- Ficha taxonómica e identidad real de la especie -->
+        <section
+          aria-label="Identificación de la especie"
+          class="my-8 rounded-2xl border border-musgo-500/25 bg-gradient-to-br from-pergamino-50 to-musgo-100/65 p-5 sm:p-7"
+        >
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <span class="rounded-md bg-bosque-800 px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-pergamino-50">
+              Infraorden Gekkota
+            </span>
+          </div>
+          <h2 class="font-serif text-xl font-semibold text-bosque-950 sm:text-2xl">
+            Geco cola de nabo (<span class="italic">Thecadactylus rapicauda</span>)
+          </h2>
+
+          <!-- Fotografía naturalista de la especie con respaldo seguro si falla la carga -->
+          <figure class="my-5 overflow-hidden rounded-2xl border border-pergamino-200 bg-white shadow-xs">
+            <div class="relative overflow-hidden bg-bosque-950/5">
+              <img
+                src="https://inaturalist-open-data.s3.amazonaws.com/photos/696403713/large.jpg"
+                alt="Geco cola de nabo (Thecadactylus rapicauda) en su entorno natural"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/960x640/e8efe6/1f3b2c?text=Thecadactylus+rapicauda+(Geco+cola+de+nabo)';"
+                class="h-auto max-h-[32rem] w-full object-cover object-center transition-transform duration-500 hover:scale-[1.015]"
+              />
+            </div>
+            <figcaption class="flex flex-col gap-1 border-t border-pergamino-200/80 bg-pergamino-50/90 px-4 py-3 text-xs leading-relaxed text-bosque-800 sm:flex-row sm:items-center sm:justify-between sm:text-sm">
+              <span>
+                <strong class="font-semibold text-bosque-950">Geco cola de nabo (<span class="italic">Thecadactylus rapicauda</span>)</strong> — Reptil nocturno y arborícola de hábitos inofensivos.
+              </span>
+              <span class="text-xs text-musgo-600">
+                Fuente fotográfica: iNaturalist
+              </span>
+            </figcaption>
+          </figure>
+
+          <p class="mt-3 text-base leading-relaxed text-bosque-900/95">
+            Este famoso "camaleón" es el <b>geco cola de nabo</b> (<i>Thecadactylus rapicauda</i>), que efectivamente cumple con las características antes mencionadas. Este geco es un reptil nocturno completamente <b>inofensivo</b> que actúa como un excelente controlador natural de plagas (come insectos, arañas y escorpiones). Tiene la cabeza ancha, una cola corta y regordeta, y colores pardos, grises y marrones que se camuflan perfectamente <b>imitando</b> el suelo o una serpiente. Es de hábitos arborícolas y se suele encontrar en bosques tropicales, selvas y a menudo en zonas rurales o paredes de construcciones humanas donde busca insectos.
+          </p>
+        </section>
+
+        <!-- Recuadro interactivo en Canvas sobre autotomía defensiva y regeneración -->
+        <aside
+          aria-labelledby="titulo-autotomia"
+          class="my-8 rounded-2xl border border-bosque-800/15 bg-gradient-to-br from-pergamino-50 via-white to-ambar-50/60 p-5 shadow-xs sm:p-7"
+        >
+          <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-ambar-100 px-3 py-1 text-xs font-semibold text-ambar-600">
+                Autotomía defensiva del geco cola de nabo
+              </span>
+              <h2
+                id="titulo-autotomia"
+                class="mt-2 font-serif text-xl font-semibold text-bosque-950 sm:text-2xl"
+              >
+                ¿Por qué tiene la cola tan corta? 
+              </h2>
+            </div>
+            <span
+              id="etiqueta-paso-autotomia"
+              class="rounded-lg bg-bosque-800 px-3 py-1.5 text-xs font-medium text-pergamino-50"
+            >
+              Paso 1 de 3
+            </span>
+          </div>
+
+          <p class="mb-4 text-sm leading-relaxed text-bosque-900/90 sm:text-base">
+            Ante un depredador o en combates entre machos, <em>Thecadactylus rapicauda</em> puede desprender parte de su cola para distraer y escapar; luego regenera una cola más corta y gruesa —de ahí su nombre común «cola de nabo»— que explica ese rasgo tan notado en La Crespa.
+          </p>
+
+          <!-- Lienzo adaptable con soporte táctil (deslizar horizontalmente para cambiar de etapa) -->
+          <div
+            id="contenedor-canvas-autotomia"
+            class="relative w-full overflow-hidden rounded-2xl border border-pergamino-200 bg-pergamino-50 shadow-inner"
+            style="aspect-ratio: 16 / 9; min-height: 220px;"
+          >
+            <canvas
+              id="canvas-autotomia"
+              aria-label="Animación interactiva del desprendimiento y regeneración de la cola en Thecadactylus rapicauda"
+              class="block h-full w-full touch-pan-y select-none"
+            ></canvas>
+          </div>
+
+          <!-- Descripción dinámica de la etapa activa -->
+          <div
+            id="descripcion-paso-autotomia"
+            role="status"
+            aria-live="polite"
+            class="mt-4 rounded-xl border border-pergamino-200 bg-pergamino-50/90 px-4 py-3 text-xs leading-relaxed text-bosque-900 sm:text-sm"
+          >
+            Cargando secuencia de autotomía...
+          </div>
+
+          <!-- Controles de reproducción/pausa y pasos -->
+          <div class="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <button
+              id="btn-toggle-autotomia"
+              type="button"
+              aria-pressed="false"
+              class="inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-xl bg-bosque-800 px-4 py-2.5 text-sm font-semibold text-pergamino-50 shadow-xs transition hover:bg-bosque-700 active:scale-[0.99] sm:w-auto"
+            >
+              <svg id="icono-pausa-autotomia" class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <rect x="6" y="5" width="4" height="14" rx="1" />
+                <rect x="14" y="5" width="4" height="14" rx="1" />
+              </svg>
+              <svg id="icono-play-autotomia" class="hidden h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.5v13l10-6.5-10-6.5z" />
+              </svg>
+              <span id="texto-btn-autotomia">Pausar</span>
+            </button>
+
+            <div
+              role="group"
+              aria-label="Seleccionar etapa del proceso"
+              class="grid grid-cols-3 gap-2 sm:flex sm:items-center"
+            >
+              <button
+                type="button"
+                data-paso-autotomia="0"
+                aria-pressed="true"
+                class="paso-btn min-h-[44px] rounded-xl border border-bosque-800 bg-bosque-800 px-3 py-2 text-xs font-semibold text-pergamino-50 transition hover:bg-bosque-700 sm:px-3.5"
+              >
+                1. Amenaza
+              </button>
+              <button
+                type="button"
+                data-paso-autotomia="1"
+                aria-pressed="false"
+                class="paso-btn min-h-[44px] rounded-xl border border-pergamino-200 bg-white px-3 py-2 text-xs font-semibold text-bosque-800 transition hover:bg-musgo-100 sm:px-3.5"
+              >
+                2. Desprendimiento
+              </button>
+              <button
+                type="button"
+                data-paso-autotomia="2"
+                aria-pressed="false"
+                class="paso-btn min-h-[44px] rounded-xl border border-pergamino-200 bg-white px-3 py-2 text-xs font-semibold text-bosque-800 transition hover:bg-musgo-100 sm:px-3.5"
+              >
+                3. Cola de nabo
+              </button>
+            </div>
+          </div>
+        </aside>
+
+        <p>
+          Por lo tanto, el hecho de que esta especie sea "peligrosa y venenosa" es 100% un <b>mito popular</b>. Las características coinciden con la descripción que daba la gente. Su cola es corta porque es común que se desprendan como un mecanismo de defensa ante los depredadores o ante sus luchas con otros machos. Y se suele pegar a los machetes pues, como buen geco, posee almohadillas adhesivas que le permiten adherirse con fuerza a las superficies.
+        </p>
+      </div>
+
+      <!-- Separador naturalista -->
+      <hr class="my-10 border-pergamino-200" />
+
+      <!-- Sección de Referencias bibliográficas -->
+      <section aria-labelledby="titulo-referencias" class="rounded-2xl bg-pergamino-50 p-5 ring-1 ring-pergamino-200 sm:p-7">
+        <h2
+          id="titulo-referencias"
+          class="mb-4 flex items-center gap-2 font-serif text-xl font-semibold text-bosque-950 sm:text-2xl"
+        >
+          <span class="inline-block h-2.5 w-2.5 rounded-full bg-musgo-600" aria-hidden="true"></span>
+          Referencias bibliográficas
+        </h2>
+
+        <ol class="list-decimal space-y-4 pl-5 text-sm leading-relaxed text-bosque-900/90 sm:text-[0.95rem]">
+          <li>
+            Pazmiño-Otamendi, G., Torres-Carvajal, O. 2018. Thecadactylus rapicauda En: Torres-Carvajal, O., Pazmiño-Otamendi, G., Ayala-Varela, F. y Salazar-Valenzuela, D. 2021. Reptiles del Ecuador. Version 2022.0. Museo de Zoología, Pontificia Universidad Católica del Ecuador.
+            <a
+              href="https://bioweb.bio/faunaweb/reptiliaweb/FichaEspecie/Thecadactylus%20rapicauda"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-link"
+            >https://bioweb.bio/faunaweb/reptiliaweb/FichaEspecie/Thecadactylus%20rapicauda</a>,
+            acceso Miércoles, 16 de Septiembre de 2026.
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/reel/DUqW-QnDjLE/?hl=es"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="ref-link"
+            >https://www.instagram.com/reel/DUqW-QnDjLE/?hl=es</a>
+          </li>
+        </ol>
+      </section>
+    </article>
+  </main>
+
+  <script>
+    /**
+     * Controlador interactivo en Canvas para ilustrar la autotomía caudal
+     * y la regeneración de una cola corta y regordeta ("cola de nabo")
+     * en Thecadactylus rapicauda.
+     */
+    (function () {
+      try {
+        const contenedor = document.getElementById('contenedor-canvas-autotomia');
+        const canvas = document.getElementById('canvas-autotomia');
+        const btnToggle = document.getElementById('btn-toggle-autotomia');
+        const textoBtn = document.getElementById('texto-btn-autotomia');
+        const iconoPausa = document.getElementById('icono-pausa-autotomia');
+        const iconoPlay = document.getElementById('icono-play-autotomia');
+        const etiquetaPaso = document.getElementById('etiqueta-paso-autotomia');
+        const descripcionPaso = document.getElementById('descripcion-paso-autotomia');
+        const botonesPaso = Array.from(document.querySelectorAll('[data-paso-autotomia]'));
+
+        if (!contenedor || !canvas || !btnToggle || !textoBtn || !etiquetaPaso || !descripcionPaso) {
+          return;
+        }
+
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        // Definición de los tres pasos narrativos del proceso
+        const pasos = [
+          {
+            titulo: '1. Amenaza o combate',
+            detalle:
+              'Paso 1 de 3 — Amenaza o combate: un depredador o un encuentro territorial entre machos pone a prueba al geco, que prepara su plano de fractura caudal para escapar.'
+          },
+          {
+            titulo: '2. Desprendimiento defensivo',
+            detalle:
+              'Paso 2 de 3 — Desprendimiento defensivo: el geco libera la porción distal de la cola, que se agita y distrae al atacante mientras el individuo se pone a salvo.'
+          },
+          {
+            titulo: '3. Regeneración en "cola de nabo"',
+            detalle:
+              'Paso 3 de 3 — Regeneración en "cola de nabo": crece una cola más corta, ancha y regordeta, con camuflaje pardo-grisáceo, un rasgo frecuente en adultos observados en campo.'
+          }
+        ];
+
+        const DURACION_PASO_MS = 4200; // Duración de cada etapa en reproducción automática
+        let pasoActual = 0;
+        let progresoPaso = 0; // Valor normalizado entre 0 y 1 dentro del paso actual
+        let reproduciendo = true;
+        let ultimoTiempo = performance.now();
+        let anchoCss = 640;
+        let altoCss = 360;
+        let touchStartX = null;
+
+        /**
+         * Actualiza los estados visuales de los botones y el texto descriptivo.
+         */
+        function actualizarInterfazPaso() {
+          const info = pasos[pasoActual] || pasos[0];
+          etiquetaPaso.textContent = `Paso ${pasoActual + 1} de ${pasos.length}`;
+          descripcionPaso.textContent = info.detalle;
+
+          botonesPaso.forEach((btn, idx) => {
+            const activo = idx === pasoActual;
+            btn.setAttribute('aria-pressed', activo ? 'true' : 'false');
+            if (activo) {
+              btn.classList.remove('border-pergamino-200', 'bg-white', 'text-bosque-800', 'hover:bg-musgo-100');
+              btn.classList.add('border-bosque-800', 'bg-bosque-800', 'text-pergamino-50', 'hover:bg-bosque-700');
+            } else {
+              btn.classList.remove('border-bosque-800', 'bg-bosque-800', 'text-pergamino-50', 'hover:bg-bosque-700');
+              btn.classList.add('border-pergamino-200', 'bg-white', 'text-bosque-800', 'hover:bg-musgo-100');
+            }
+          });
+        }
+
+        /**
+         * Cambia manualmente a un paso específico.
+         */
+        function irAPaso(nuevoPaso, reiniciarProgreso = true) {
+          const total = pasos.length;
+          pasoActual = ((nuevoPaso % total) + total) % total;
+          if (reiniciarProgreso) {
+            progresoPaso = 0;
+          }
+          actualizarInterfazPaso();
+          dibujarEscena();
+        }
+
+        /**
+         * Alterna entre reproducción automática y pausa.
+         */
+        function alternarReproduccion() {
+          reproduciendo = !reproduciendo;
+          btnToggle.setAttribute('aria-pressed', reproduciendo ? 'false' : 'true');
+          if (reproduciendo) {
+            textoBtn.textContent = 'Pausar';
+            iconoPausa.classList.remove('hidden');
+            iconoPlay.classList.add('hidden');
+            ultimoTiempo = performance.now();
+          } else {
+            textoBtn.textContent = 'Reproducir';
+            iconoPausa.classList.add('hidden');
+            iconoPlay.classList.remove('hidden');
+          }
+        }
+
+        /**
+         * Ajusta la resolución interna del canvas al tamaño del contenedor y DPR actual.
+         */
+        function redimensionarCanvas() {
+          const rect = contenedor.getBoundingClientRect();
+          anchoCss = Math.max(280, Math.round(rect.width || 600));
+          altoCss = Math.max(210, Math.round(rect.height || 320));
+          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+          canvas.width = Math.round(anchoCss * dpr);
+          canvas.height = Math.round(altoCss * dpr);
+          ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+          dibujarEscena();
+        }
+
+        /**
+         * Dibuja una rama o soporte naturalista en la parte inferior del lienzo.
+         */
+        function dibujarEntornoNatural(escala) {
+          const gradFondo = ctx.createLinearGradient(0, 0, 0, altoCss);
+          gradFondo.addColorStop(0, '#f4efe6');
+          gradFondo.addColorStop(0.68, '#e8efe6');
+          gradFondo.addColorStop(1, '#dce7d8');
+          ctx.fillStyle = gradFondo;
+          ctx.fillRect(0, 0, anchoCss, altoCss);
+
+          // Motas suaves de follaje al fondo
+          ctx.save();
+          ctx.fillStyle = 'rgba(74, 107, 73, 0.08)';
+          ctx.beginPath();
+          ctx.arc(anchoCss * 0.18, altoCss * 0.25, 48 * escala, 0, Math.PI * 2);
+          ctx.arc(anchoCss * 0.82, altoCss * 0.22, 56 * escala, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+
+          // Rama / corteza donde se apoya el geco
+          const yRama = altoCss * 0.66;
+          ctx.save();
+          ctx.strokeStyle = '#6e5239';
+          ctx.lineWidth = Math.max(8, 12 * escala);
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(anchoCss * 0.05, yRama + 6 * escala);
+          ctx.quadraticCurveTo(anchoCss * 0.5, yRama - 4 * escala, anchoCss * 0.95, yRama + 8 * escala);
+          ctx.stroke();
+
+          ctx.strokeStyle = '#8b6a4b';
+          ctx.lineWidth = Math.max(3, 4 * escala);
+          ctx.beginPath();
+          ctx.moveTo(anchoCss * 0.1, yRama + 3 * escala);
+          ctx.quadraticCurveTo(anchoCss * 0.5, yRama - 7 * escala, anchoCss * 0.9, yRama + 5 * escala);
+          ctx.stroke();
+          ctx.restore();
+        }
+
+        /**
+         * Dibuja el cuerpo, cabeza, patas y manchas del geco Thecadactylus rapicauda.
+         */
+        function dibujarCuerpoGeco(cx, cy, escala, oscilacion) {
+          ctx.save();
+          ctx.translate(cx, cy);
+          ctx.rotate(Math.sin(oscilacion) * 0.025);
+
+          // Patas traseras y delanteras con dedos expandidos
+          const patas = [
+            { x: -24 * escala, y: 10 * escala, ang: 0.45 },
+            { x: -20 * escala, y: -10 * escala, ang: -0.45 },
+            { x: 24 * escala, y: 10 * escala, ang: 0.5 },
+            { x: 20 * escala, y: -10 * escala, ang: -0.5 }
+          ];
+
+          patas.forEach((p, idx) => {
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.ang + Math.sin(oscilacion * 1.4 + idx) * 0.06);
+            ctx.strokeStyle = '#5a4c3c';
+            ctx.lineWidth = Math.max(3.5, 5 * escala);
+            ctx.lineCap = 'round';
+            ctx.beginPath();
+            ctx.moveTo(0, 0);
+            ctx.lineTo(8 * escala, (p.y > 0 ? 1 : -1) * 11 * escala);
+            ctx.stroke();
+
+            // Almohadilla / dedo
+            ctx.fillStyle = '#73614d';
+            ctx.beginPath();
+            ctx.ellipse(11 * escala, (p.y > 0 ? 1 : -1) * 13 * escala, 4.5 * escala, 2.5 * escala, 0.3, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          });
+
+          // Tronco pardo-grisáceo robusto
+          const gradCuerpo = ctx.createLinearGradient(0, -14 * escala, 0, 14 * escala);
+          gradCuerpo.addColorStop(0, '#8d7b66');
+          gradCuerpo.addColorStop(0.5, '#6f604e');
+          gradCuerpo.addColorStop(1, '#554839');
+
+          ctx.fillStyle = gradCuerpo;
+          ctx.beginPath();
+          ctx.ellipse(0, 0, 38 * escala, 13 * escala, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Bandas dorsales suaves propias de T. rapicauda
+          ctx.fillStyle = 'rgba(42, 34, 26, 0.28)';
+          [-14, 2, 16].forEach((mx) => {
+            ctx.beginPath();
+            ctx.ellipse(mx * escala, 0, 4.5 * escala, 11.5 * escala, 0.12, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          // Cabeza ancha y triangular característica del geco cola de nabo
+          ctx.fillStyle = '#7a6955';
+          ctx.beginPath();
+          ctx.moveTo(32 * escala, -10 * escala);
+          ctx.quadraticCurveTo(54 * escala, -13 * escala, 60 * escala, 0);
+          ctx.quadraticCurveTo(54 * escala, 13 * escala, 32 * escala, 10 * escala);
+          ctx.closePath();
+          ctx.fill();
+
+          // Ojos grandes de hábitos nocturnos
+          [-7.5, 7.5].forEach((oy) => {
+            ctx.fillStyle = '#d8b45c';
+            ctx.beginPath();
+            ctx.arc(46 * escala, oy * escala, 3.6 * escala, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = '#18221c';
+            ctx.beginPath();
+            ctx.ellipse(46.5 * escala, oy * escala, 1.1 * escala, 3 * escala, 0, 0, Math.PI * 2);
+            ctx.fill();
+          });
+
+          ctx.restore();
+        }
+
+        /**
+         * Dibuja una cola con forma variable (larga original o corta y regordeta tipo nabo).
+         */
+        function dibujarSegmentoCola(xInicio, yInicio, escala, longitud, grosorBase, esNabo, fase, alpha = 1) {
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, Math.min(1, alpha));
+          ctx.translate(xInicio, yInicio);
+          ctx.rotate(Math.sin(fase) * 0.08);
+
+          const gradCola = ctx.createLinearGradient(0, 0, -longitud, 0);
+          gradCola.addColorStop(0, '#6e5e4c');
+          gradCola.addColorStop(0.65, '#8c7862');
+          gradCola.addColorStop(1, esNabo ? '#5b4d3d' : '#a18d76');
+
+          ctx.fillStyle = gradCola;
+          ctx.beginPath();
+          ctx.moveTo(0, -grosorBase * 0.5);
+
+          if (esNabo) {
+            // Forma engrosada y redondeada tipo "cola de nabo"
+            ctx.bezierCurveTo(
+              -longitud * 0.35,
+              -grosorBase * 0.95,
+              -longitud * 0.85,
+              -grosorBase * 0.85,
+              -longitud,
+              0
+            );
+            ctx.bezierCurveTo(
+              -longitud * 0.85,
+              grosorBase * 0.85,
+              -longitud * 0.35,
+              grosorBase * 0.95,
+              0,
+              grosorBase * 0.5
+            );
+          } else {
+            // Cola original ahusada
+            ctx.quadraticCurveTo(-longitud * 0.55, -grosorBase * 0.55, -longitud, Math.sin(fase * 1.5) * 4 * escala);
+            ctx.quadraticCurveTo(-longitud * 0.55, grosorBase * 0.45, 0, grosorBase * 0.5);
+          }
+
+          ctx.closePath();
+          ctx.fill();
+
+          // Marcas sutiles en la cola
+          ctx.strokeStyle = 'rgba(34, 27, 20, 0.25)';
+          ctx.lineWidth = Math.max(1.5, 2 * escala);
+          const marcas = esNabo ? 2 : 3;
+          for (let i = 1; i <= marcas; i++) {
+            const mx = -(longitud * i) / (marcas + 1);
+            const mh = (esNabo ? grosorBase * 0.65 : grosorBase * 0.4) * (1 - i * 0.14);
+            ctx.beginPath();
+            ctx.moveTo(mx, -mh);
+            ctx.lineTo(mx, mh);
+            ctx.stroke();
+          }
+
+          ctx.restore();
+        }
+
+        /**
+         * Dibuja un indicador visual sutil de amenaza/depredador en el Paso 1.
+         */
+        function dibujarAmenaza(escala, tiempoSec) {
+          const ax = anchoCss * 0.16 + Math.sin(tiempoSec * 3) * 6 * escala;
+          const ay = altoCss * 0.34 + Math.cos(tiempoSec * 2.2) * 4 * escala;
+
+          ctx.save();
+          ctx.translate(ax, ay);
+
+          // Sombra/halo ámbar de alerta
+          ctx.fillStyle = 'rgba(180, 105, 30, 0.14)';
+          ctx.beginPath();
+          ctx.arc(0, 0, 28 * escala, 0, Math.PI * 2);
+          ctx.fill();
+
+          // Silueta estilizada de ave/depredador acercándose
+          ctx.fillStyle = '#b4691e';
+          ctx.beginPath();
+          ctx.moveTo(-16 * escala, -2 * escala);
+          ctx.quadraticCurveTo(0, -14 * escala, 16 * escala, 0);
+          ctx.quadraticCurveTo(2, 6 * escala, -16 * escala, -2 * escala);
+          ctx.fill();
+
+          ctx.strokeStyle = '#b4691e';
+          ctx.lineWidth = Math.max(2, 2.5 * escala);
+          ctx.beginPath();
+          ctx.moveTo(18 * escala, -8 * escala);
+          ctx.lineTo(25 * escala, -13 * escala);
+          ctx.moveTo(20 * escala, 2 * escala);
+          ctx.lineTo(28 * escala, 0);
+          ctx.stroke();
+
+          ctx.restore();
+        }
+
+        /**
+         * Renderiza la escena completa según el paso activo y su progreso.
+         */
+        function dibujarEscena() {
+          const escala = Math.min(anchoCss / 640, altoCss / 360);
+          const tiempoSec = performance.now() / 1000;
+          const yBase = altoCss * 0.56;
+          const xCuerpo = anchoCss * 0.56;
+
+          dibujarEntornoNatural(escala);
+
+          if (pasoActual === 0) {
+            // Paso 1: Amenaza y cola completa lista para defensa
+            dibujarAmenaza(escala, tiempoSec);
+            dibujarSegmentoCola(
+              xCuerpo - 34 * escala,
+              yBase,
+              escala,
+              76 * escala,
+              15 * escala,
+              false,
+              tiempoSec * 3.2,
+              1
+            );
+            dibujarCuerpoGeco(xCuerpo, yBase, escala, tiempoSec * 2.5);
+          } else if (pasoActual === 1) {
+            // Paso 2: Desprendimiento caudal y fragmento que se separa/agita
+            const separacion = Math.min(1, progresoPaso * 1.4);
+            const munonLongitud = (22 - 8 * separacion) * escala;
+
+            // Pequeño muñón tras el desprendimiento
+            dibujarSegmentoCola(
+              xCuerpo - 34 * escala,
+              yBase,
+              escala,
+              munonLongitud,
+              15 * escala,
+              false,
+              tiempoSec * 4,
+              1
+            );
+
+            // Destello sutil en el punto de fractura
+            if (separacion < 0.85) {
+              ctx.save();
+              ctx.strokeStyle = `rgba(207, 125, 38, ${0.85 * (1 - separacion * 0.8)})`;
+              ctx.lineWidth = 2;
+              ctx.beginPath();
+              ctx.arc(xCuerpo - 42 * escala, yBase, (10 + separacion * 10) * escala, 0, Math.PI * 2);
+              ctx.stroke();
+              ctx.restore();
+            }
+
+            // Fragmento desprendido moviéndose hacia la izquierda y abajo
+            const xFrag = xCuerpo - (58 + separacion * 46) * escala;
+            const yFrag = yBase + separacion * 20 * escala + Math.sin(tiempoSec * 14) * 3 * escala;
+            dibujarSegmentoCola(
+              xFrag,
+              yFrag,
+              escala,
+              52 * escala,
+              13 * escala,
+              false,
+              tiempoSec * 16,
+              Math.max(0.25, 1 - separacion * 0.55)
+            );
+
+            dibujarCuerpoGeco(xCuerpo + separacion * 10 * escala, yBase, escala, tiempoSec * 5);
+          } else {
+            // Paso 3: Regeneración de la cola corta y gruesa ("cola de nabo")
+            const crecimiento = Math.min(1, progresoPaso * 1.25);
+            const longitudNabo = (14 + 28 * crecimiento) * escala;
+            const grosorNabo = (14 + 9 * crecimiento) * escala;
+
+            dibujarSegmentoCola(
+              xCuerpo - 34 * escala,
+              yBase,
+              escala,
+              longitudNabo,
+              grosorNabo,
+              true,
+              tiempoSec * 2.2,
+              1
+            );
+            dibujarCuerpoGeco(xCuerpo, yBase, escala, tiempoSec * 2);
+          }
+
+          // Barra de progreso sutil en la parte inferior del lienzo
+          const anchoBarra = anchoCss * (pasoActual + progresoPaso) / pasos.length;
+          ctx.fillStyle = 'rgba(31, 59, 44, 0.14)';
+          ctx.fillRect(0, altoCss - 5, anchoCss, 5);
+          ctx.fillStyle = '#4a6b49';
+          ctx.fillRect(0, altoCss - 5, Math.min(anchoCss, anchoBarra), 5);
+        }
+
+        /**
+         * Bucle principal de animación.
+         */
+        function bucleAnimacion(ahora) {
+          const deltaMs = Math.min(200, Math.max(0, ahora - ultimoTiempo));
+          ultimoTiempo = ahora;
+
+          if (reproduciendo) {
+            progresoPaso += deltaMs / DURACION_PASO_MS;
+            if (progresoPaso >= 1) {
+              progresoPaso = 0;
+              pasoActual = (pasoActual + 1) % pasos.length;
+              actualizarInterfazPaso();
+            }
+          }
+
+          dibujarEscena();
+          window.requestAnimationFrame(bucleAnimacion);
+        }
+
+        // Eventos de botones de control
+        btnToggle.addEventListener('click', alternarReproduccion);
+        botonesPaso.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-paso-autotomia'));
+            if (!Number.isNaN(idx)) {
+              irAPaso(idx, true);
+            }
+          });
+        });
+
+        // Soporte táctil para cambiar de paso deslizando horizontalmente sobre el canvas
+        canvas.addEventListener(
+          'touchstart',
+          (evt) => {
+            if (evt.touches && evt.touches.length > 0) {
+              touchStartX = evt.touches[0].clientX;
+            }
+          },
+          { passive: true }
+        );
+
+        canvas.addEventListener(
+          'touchend',
+          (evt) => {
+            if (touchStartX === null) return;
+            const touchEndX = evt.changedTouches && evt.changedTouches[0] ? evt.changedTouches[0].clientX : touchStartX;
+            const deltaX = touchEndX - touchStartX;
+            touchStartX = null;
+
+            if (Math.abs(deltaX) > 36) {
+              if (deltaX < 0) {
+                irAPaso(pasoActual + 1, true);
+              } else {
+                irAPaso(pasoActual - 1, true);
+              }
+            }
+          },
+          { passive: true }
+        );
+
+        // Redimensionado adaptable
+        if (typeof ResizeObserver !== 'undefined') {
+          const observer = new ResizeObserver(redimensionarCanvas);
+          observer.observe(contenedor);
+        } else {
+          window.addEventListener('resize', redimensionarCanvas);
+        }
+
+        actualizarInterfazPaso();
+        redimensionarCanvas();
+        window.requestAnimationFrame(bucleAnimacion);
+      } catch (error) {
+        // Evita fallos silenciosos si el entorno bloquea canvas o animación
+      }
+    })();
+  </script>
+</body>
+</html>
