@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Descubriendo un morro en La Crespa</title>
+  <!-- Carga de Tailwind CSS para diseño responsivo y utilidades visuales -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f3f7f2;
+      --surface: #ffffff;
+      --surface-soft: #edf4eb;
+      --surface-panel: #13291a;
+      --text-main: #1b281e;
+      --text-muted: #475b4c;
+      --forest-deep: #184225;
+      --forest-mid: #2b7540;
+      --forest-bright: #3c9154;
+      --leaf-soft: #a3d6ac;
+      --border-soft: rgba(24, 66, 37, 0.14);
+      --shadow-main: 0 22px 55px rgba(18, 42, 25, 0.09);
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(circle at 10% 5%, rgba(163, 214, 172, 0.34), transparent 42%),
+        radial-gradient(circle at 90% 95%, rgba(43, 117, 64, 0.15), transparent 45%),
+        var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.78;
+    }
+
+    .article-card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-main);
+    }
+
+    .banner-botanic {
+      background: linear-gradient(135deg, #14361e 0%, #246135 62%, #38884d 100%);
+    }
+
+    .callout-botanic {
+      background: var(--surface-soft);
+      border-left: 5px solid var(--forest-mid);
+    }
+
+    .highlight-botanic {
+      background: linear-gradient(95deg, rgba(43, 117, 64, 0.09), rgba(163, 214, 172, 0.24));
+      border: 1px solid var(--border-soft);
+    }
+
+    /* Animación pulsante para los marcadores interactivos (hotspots) */
+    @keyframes hotspotPulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(163, 214, 172, 0.8);
+      }
+      70% {
+        box-shadow: 0 0 0 13px rgba(163, 214, 172, 0);
+      }
+      100% {
+        box-shadow: 0 0 0 0 rgba(163, 214, 172, 0);
+      }
+    }
+
+    .hotspot-btn {
+      animation: hotspotPulse 2.4s infinite;
+      transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .hotspot-btn:not(.is-active) {
+      transform: translate(-50%, -50%);
+    }
+
+    .hotspot-btn:hover,
+    .hotspot-btn:focus-visible {
+      transform: translate(-50%, -50%) scale(1.14);
+      outline: none;
+    }
+
+    .hotspot-btn.is-active {
+      transform: translate(-50%, -50%) scale(1.18);
+      background-color: #a3d6ac;
+      color: #13291a;
+      border-color: #ffffff;
+      box-shadow: 0 0 0 4px rgba(163, 214, 172, 0.45), 0 8px 18px rgba(0, 0, 0, 0.38);
+    }
+  </style>
+</head>
+<body class="min-h-screen py-6 px-3.5 sm:py-11 sm:px-6 antialiased overflow-x-hidden">
+
+  <!-- Tarjeta principal del artículo (sin etiquetas <header> ni <footer>) -->
+  <article class="article-card max-w-[840px] mx-auto rounded-3xl overflow-hidden">
+
+    <!-- Cabecera interna visual del artículo -->
+    <section class="banner-botanic text-white px-6 py-9 sm:px-10 sm:py-11 relative overflow-hidden">
+      <svg class="absolute -right-4 -bottom-4 w-44 h-44 text-white/10 pointer-events-none" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+        <path d="M5 196 Q 75 55 135 122 T 198 22 L 198 198 Z" fill="currentColor" />
+        <path d="M0 198 Q 95 92 155 144 T 200 72" stroke="currentColor" stroke-width="2.5" fill="none" />
+      </svg>
+
+
+
+      <h1 class="text-3xl sm:text-4xl md:text-[2.65rem] font-extrabold leading-[1.16] tracking-tight text-white">
+        Descubriendo un morro en La Crespa
+      </h1>
+    </section>
+
+    <!-- Contenido editorial -->
+    <section class="px-6 py-8 sm:px-10 sm:py-10 space-y-6 text-base sm:text-[1.06rem]">
+      <!-- Párrafo 1 -->
+      <p>
+        En La Crespa, la geografía combina pendientes pronunciadas, vegetación abundante y tramos viales sinuosos que invitan a mirar más allá del asfalto, y es justo ahí donde encontramos un <b>morro</b>.
+      </p>
+
+      <!-- Párrafo 2 -->
+      <p>
+        Entender qué es un morro ayuda a leer con mayor claridad estas formaciones del relieve y a apreciar cómo se relacionan con el entorno natural de la zona. En geografía y geomorfología, un morro es una <b>elevación del terreno</b> o promontorio natural que destaca por su perfil <b>redondeado</b> o cónico y por contar con laderas escarpadas o de fuerte inclinación.
+      </p>
+
+      <!-- Párrafo 3: Callout box -->
+      <aside class="callout-botanic my-7 p-6 sm:p-7 rounded-r-2xl rounded-l-md shadow-sm" aria-label="Más allá de la llanura">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-wider text-[#184225] mb-2">
+          <svg class="w-4 h-4 text-[#2b7540] shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8M14 7h7v7" />
+          </svg>
+          Desvelando el significado de morro
+        </div>
+        <p class="text-[#475b4c] text-[0.98rem] leading-[1.72] m-0">
+          Una idea muy extendida es que un morro debe levantarse aislado en medio de una llanura. Sin embargo, no es una condición indispensable: una elevación puede tener esa forma prominente y marcada aun cuando forme parte de un conjunto montañoso más amplio o se proyecte hacia un valle o quebrada. Lo que caracteriza al morro es su <b>aspecto macizo</b> y bien definido frente a lo que lo rodea.
+        </p>
+      </aside>
+
+      <!-- Párrafo 4 -->
+      <p>
+        Ya sea subiendo o bajando por la carretera, destaca un morro muy conocido en el sector.
+      </p>
+
+      <!-- Figura interactiva con puntos de interés (Hotspots) -->
+      <figure class="my-8 bg-[#102216] rounded-2xl overflow-hidden border border-[#184225]/25 shadow-[0_14px_34px_rgba(16,34,22,0.18)]">
+        <div class="relative select-none bg-[#152e1d]">
+          <!-- Fotografía principal en subcarpeta imgblog -->
+          <img
+            id="morro-photo"
+            src="imgblog/476979789_9394804173905221_5775708391402531165_n.jpg"
+            alt="Curva pronunciada de la carretera rodeando un morro cónico cubierto de vegetación herbácea y arbustiva en La Crespa"
+            class="w-full max-h-[540px] object-cover block"
+            onerror="handleImageFallback()"
+          />
+
+          <!-- Ilustración SVG de respaldo si la ruta relativa no está disponible en la vista previa aislada -->
+          <div id="fallback-illustration" class="hidden w-full bg-gradient-to-b from-[#2b4c39] via-[#1c3827] to-[#12261a] relative">
+            <svg class="w-full h-[300px] sm:h-[400px] block" viewBox="0 0 800 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <!-- Cielo nublado de montaña -->
+              <rect width="800" height="440" fill="#7d8c86" opacity="0.28" />
+              <!-- Montañas de fondo -->
+              <path d="M0 240 Q 130 165 260 225 T 550 185 T 800 160 L 800 440 L 0 440 Z" fill="#1e422a" />
+              <!-- Palmas en la cima izquierda del morro -->
+              <g stroke="#142d1c" stroke-width="3" fill="none">
+                <path d="M255 95 L 258 55" />
+                <path d="M258 55 Q 242 46 234 58 M258 55 Q 250 38 262 36 M258 55 Q 274 44 280 56" />
+                <path d="M282 88 L 285 45" />
+                <path d="M285 45 Q 268 35 260 47 M285 45 Q 280 28 292 27 M285 45 Q 302 36 308 49" />
+              </g>
+              <!-- Morro cónico central -->
+              <path d="M165 305 C 205 180, 260 45, 345 25 C 430 45, 495 185, 545 300 C 460 335, 250 335, 165 305 Z" fill="#4f6c35" />
+              <!-- Afloramiento rocoso expuesto (sector izquierdo) -->
+              <path d="M242 150 Q 275 132 308 156 Q 295 185 256 182 Z" fill="#2c3329" opacity="0.85" />
+              <!-- Textura de gramíneas y arbustos en ladera -->
+              <path d="M335 125 Q 410 175 475 265 L 290 275 Z" fill="#63823e" opacity="0.7" />
+              <!-- Carretera en curva de herradura -->
+              <path d="M135 235 C 20 275, 45 355, 340 355 C 635 355, 675 265, 535 215" stroke="#a6adb0" stroke-width="34" fill="none" stroke-linecap="round" />
+              <path d="M135 235 C 20 275, 45 355, 340 355 C 635 355, 675 265, 535 215" stroke="#d5dcde" stroke-width="2" stroke-dasharray="10 10" fill="none" />
+              <!-- Vegetación en primer plano -->
+              <path d="M0 365 Q 220 345 450 375 T 800 355 L 800 440 L 0 440 Z" fill="#3a6b2c" />
+            </svg>
+            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 bg-black/55 backdrop-blur-sm px-3.5 py-2 rounded-xl border border-white/15">
+              <span class="text-[11px] sm:text-xs text-[#d6ecd9]">
+                Vista esquemática activa · Ruta configurada: <code class="text-[#a3d6ac]">imgblog/476979789_9394804173905221_5775708391402531165_n.jpg</code>
+              </span>
+            </div>
+          </div>
+
+          <!-- Punto 1: Cima con palmas y dosel arbóreo (desplazado más a la izquierda: top 14%, left 32%) -->
+          <button
+            type="button"
+            data-hotspot="1"
+            aria-label="1. Cima con palmas y dosel arbóreo"
+            class="hotspot-btn is-active absolute top-[14%] left-[32%] z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#184225]/95 text-white border-2 border-[#a3d6ac] font-bold text-xs sm:text-sm flex items-center justify-center cursor-pointer shadow-lg"
+          >
+            1
+          </button>
+
+          <!-- Punto 2: Afloramiento rocoso expuesto -->
+          <button
+            type="button"
+            data-hotspot="2"
+            aria-label="2. Afloramiento rocoso expuesto"
+            class="hotspot-btn absolute top-[34%] left-[34%] z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#184225]/95 text-white border-2 border-[#a3d6ac] font-bold text-xs sm:text-sm flex items-center justify-center cursor-pointer shadow-lg"
+          >
+            2
+          </button>
+
+          <!-- Punto 3: Manto denso de gramíneas y arbustos -->
+          <button
+            type="button"
+            data-hotspot="3"
+            aria-label="3. Manto denso de gramíneas y arbustos"
+            class="hotspot-btn absolute top-[52%] left-[53%] z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#184225]/95 text-white border-2 border-[#a3d6ac] font-bold text-xs sm:text-sm flex items-center justify-center cursor-pointer shadow-lg"
+          >
+            3
+          </button>
+
+          <!-- Punto 4: Curva en herradura y cambio de nivel -->
+          <button
+            type="button"
+            data-hotspot="4"
+            aria-label="4. Curva en herradura y cambio de nivel"
+            class="hotspot-btn absolute top-[66%] left-[66%] z-10 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#184225]/95 text-white border-2 border-[#a3d6ac] font-bold text-xs sm:text-sm flex items-center justify-center cursor-pointer shadow-lg"
+          >
+            4
+          </button>
+        </div>
+
+        <!-- Panel interactivo inferior sincronizado -->
+        <div class="bg-[#13291a] px-4 py-4 sm:px-6 sm:py-5 border-t border-white/10 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-[0.11em] text-[#a3d6ac]">
+              Explora los 4 puntos del relieve
+            </span>
+
+            <!-- Botón discreto para cargar foto local si el entorno aislado no resuelve imgblog/ -->
+            
+            <input id="local-photo-upload" type="file" accept="image/*" class="sr-only" />
+          </div>
+
+          <!-- Botones rápidos sincronizados (pills) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2" role="tablist" aria-label="Puntos de interés sobre la imagen">
+            <button
+              type="button"
+              data-hotspot="1"
+              class="quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#a3d6ac] text-[#13291a] border border-[#a3d6ac] transition cursor-pointer flex items-center gap-2.5"
+            >
+              <span class="w-5 h-5 rounded-full bg-[#13291a] text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0">1</span>
+              <span class="truncate">Cima con palmas y dosel arbóreo</span>
+            </button>
+
+            <button
+              type="button"
+              data-hotspot="2"
+              class="quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white/5 text-[#dceee0] hover:bg-white/10 border border-white/10 transition cursor-pointer flex items-center gap-2.5"
+            >
+              <span class="w-5 h-5 rounded-full bg-white/15 text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0">2</span>
+              <span class="truncate">Afloramiento rocoso expuesto</span>
+            </button>
+
+            <button
+              type="button"
+              data-hotspot="3"
+              class="quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white/5 text-[#dceee0] hover:bg-white/10 border border-white/10 transition cursor-pointer flex items-center gap-2.5"
+            >
+              <span class="w-5 h-5 rounded-full bg-white/15 text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0">3</span>
+              <span class="truncate">Manto denso de gramíneas y arbustos</span>
+            </button>
+
+            <button
+              type="button"
+              data-hotspot="4"
+              class="quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white/5 text-[#dceee0] hover:bg-white/10 border border-white/10 transition cursor-pointer flex items-center gap-2.5"
+            >
+              <span class="w-5 h-5 rounded-full bg-white/15 text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0">4</span>
+              <span class="truncate">Curva en herradura y cambio de nivel</span>
+            </button>
+          </div>
+
+          <!-- Tarjeta informativa dinámica -->
+          <div class="rounded-2xl bg-[#1b3824] border border-[#a3d6ac]/25 p-4 sm:p-5 text-[#e6f4e9]">
+            <h2 id="hotspot-title" class="text-sm sm:text-base font-bold text-white mb-1.5">
+              1. Cima con palmas y dosel arbóreo
+            </h2>
+            <p id="hotspot-desc" class="text-xs sm:text-sm text-[#cde6d2] leading-[1.65] m-0">
+              En la parte superior del morro, donde la pendiente cede ligeramente, prosperan palmas y árboles de mayor porte que destacan sobre el perfil cónico.
+            </p>
+          </div>
+        </div>
+
+        <!-- Epígrafe descriptivo de la fotografía -->
+        <figcaption class="px-5 py-4 sm:px-6 text-[0.92rem] leading-[1.6] text-[#e3f1e6] bg-[#162e1e] border-t border-white/10">
+          Vista panorámica de una cerrada curva en herradura que rodea la base de un prominente morro de perfil cónico en La Crespa. Sus laderas escarpadas están densamente cubiertas por gramíneas, arbustos y árboles en su cima.
+        </figcaption>
+      </figure>
+
+      <!-- Párrafo 5 -->
+      <p>
+        La Crespa, ubicada en las inmediaciones de la cordillera de Jama, ofrece un escenario ideal para observar cómo interactúan la topografía y la vida vegetal. Las laderas inclinadas no suelen verse desnudas o secas. Al contrario, la <b>humedad</b> ambiental favorece que la vegetación cubra gran parte del relieve con hierbas, arbustos y especies adaptadas a los suelos inclinados. Esa <b>cubierta verde</b> cumple un papel clave en el paisaje: suaviza visualmente las pendientes y ayuda a proteger la superficie del suelo frente a las lluvias intensas.
+      </p>
+
+      <!-- Párrafo 6: Franja destacada -->
+      <div class="highlight-botanic mt-8 p-5 sm:p-6 rounded-2xl">
+        <p class="m-0 font-medium text-[#184225] leading-[1.72]">
+          Las curvas cerradas y los cambios de nivel permiten sortear las diferencias de altura y avanzar por una <b>geografía compleja</b>, haciendo que cada trayecto sea un recorrido cercano a la dinámica natural de la montaña.
+        </p>
+      </div>
+    </section>
+  </article>
+
+  <script>
+    // Información detallada de cada punto de interés sobre la imagen
+    const HOTSPOTS = {
+      1: {
+        title: '1. Cima con palmas y dosel arbóreo',
+        description:
+          'En la parte superior del morro, donde la pendiente cede ligeramente, prosperan palmas y árboles de mayor porte que destacan sobre el perfil cónico.'
+      },
+      2: {
+        title: '2. Afloramiento rocoso expuesto',
+        description:
+          'Este sector escarpado deja ver la estructura maciza y el sustrato geológico que sostiene la elevación frente al valle.'
+      },
+      3: {
+        title: '3. Manto denso de gramíneas y arbustos',
+        description:
+          'La humedad ambiental permite que hierbas y arbustos cubran casi toda la ladera inclinada, reteniendo el suelo frente a lluvias intensas.'
+      },
+      4: {
+        title: '4. Curva en herradura y cambio de nivel',
+        description:
+          'El trazado vial rodea la base del promontorio mediante una curva cerrada que permite salvar los desniveles del relieve montañoso.'
+      }
+    };
+
+    const hotspotTitleEl = document.getElementById('hotspot-title');
+    const hotspotDescEl = document.getElementById('hotspot-desc');
+
+    function activateHotspot(id) {
+      const selected = HOTSPOTS[id];
+      if (!selected) return;
+
+      // Actualiza el estado activo de los marcadores sobre la imagen
+      document.querySelectorAll('.hotspot-btn').forEach((marker) => {
+        const isCurrent = marker.getAttribute('data-hotspot') === String(id);
+        marker.classList.toggle('is-active', isCurrent);
+        marker.setAttribute('aria-pressed', isCurrent ? 'true' : 'false');
+      });
+
+      // Actualiza el estado activo de los botones rápidos inferiores
+      document.querySelectorAll('.quick-pill').forEach((pill) => {
+        const isCurrent = pill.getAttribute('data-hotspot') === String(id);
+        const badge = pill.querySelector('span:first-child');
+        if (isCurrent) {
+          pill.className =
+            'quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-[#a3d6ac] text-[#13291a] border border-[#a3d6ac] transition cursor-pointer flex items-center gap-2.5';
+          if (badge) {
+            badge.className =
+              'w-5 h-5 rounded-full bg-[#13291a] text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0';
+          }
+        } else {
+          pill.className =
+            'quick-pill text-left px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white/5 text-[#dceee0] hover:bg-white/10 border border-white/10 transition cursor-pointer flex items-center gap-2.5';
+          if (badge) {
+            badge.className =
+              'w-5 h-5 rounded-full bg-white/15 text-[#a3d6ac] text-[11px] font-bold flex items-center justify-center shrink-0';
+          }
+        }
+      });
+
+      // Actualiza título y descripción en la tarjeta informativa
+      hotspotTitleEl.textContent = selected.title;
+      hotspotDescEl.textContent = selected.description;
+    }
+
+    document.querySelectorAll('[data-hotspot]').forEach((el) => {
+      el.addEventListener('click', () => {
+        activateHotspot(el.getAttribute('data-hotspot'));
+      });
+    });
+
+    // Activa el respaldo ilustrado SVG si la ruta relativa imgblog/... no está presente en vista previa aislada
+    function handleImageFallback() {
+      const img = document.getElementById('morro-photo');
+      const fallback = document.getElementById('fallback-illustration');
+      if (img && fallback) {
+        img.classList.add('hidden');
+        fallback.classList.remove('hidden');
+      }
+    }
+
+    // Permite previsualizar la foto local seleccionada por el usuario
+    const uploadInput = document.getElementById('local-photo-upload');
+    if (uploadInput) {
+      uploadInput.addEventListener('change', (event) => {
+        const file = event.target.files && event.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = document.getElementById('morro-photo');
+          const fallback = document.getElementById('fallback-illustration');
+          if (img && e.target && e.target.result) {
+            img.onerror = null;
+            img.src = e.target.result;
+            img.classList.remove('hidden');
+          }
+          if (fallback) {
+            fallback.classList.add('hidden');
+          }
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // Inicializa con el Punto 1 seleccionado
+    activateHotspot(1);
+  </script>
+</body>
+</html>
